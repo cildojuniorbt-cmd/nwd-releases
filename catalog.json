@@ -346,5 +346,9 @@
     "en": "First version for testing."
    }
   ]
+ },
+ "account": {
+  "url": "https://hujabdvfqcamjlrdtpjm.supabase.co",
+  "anonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imh1amFiZHZmcWNhbWpscmR0cGptIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTczODgwNTMsImV4cCI6MjExMjk2NDA1M30.DA05wbysNDM3OLUa5GZzQ9XucVP3jexPT8-UAct07_A"
  }
 }
