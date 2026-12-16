@@ -225,6 +225,27 @@
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-AutoMix-0.1.0/NWD-AutoMix-0.1.0-mac.zip",
    "image": "automix",
    "comingSoon": false
+  },
+  {
+   "id": "NWD Mix Rack",
+   "category": "Categoria 1",
+   "kind": {
+    "pt": "Rack ao vivo (brinde nos bundles)",
+    "en": "Live rack (free with bundles)"
+   },
+   "description": {
+    "pt": "Carrega os plugins NWD em cadeia, com baixa latência, para usar ao vivo. Vem de brinde em qualquer bundle.",
+    "en": "Loads NWD plugins in a chain, low latency, for live use. Free with any bundle."
+   },
+   "version": "",
+   "date": "",
+   "size": "",
+   "notes": [],
+   "win": "",
+   "mac": "",
+   "image": "",
+   "comingSoon": true,
+   "gift": true
   }
  ],
  "bundles": [
@@ -261,7 +282,8 @@
     "NWD AutoMix",
     "NWD ChronoBus",
     "NWD Channel",
-    "NWD MasterPro"
+    "NWD MasterPro",
+    "NWD Mix Rack"
    ],
    "price": "",
    "buy": ""
@@ -283,7 +305,8 @@
     "ALI-COMP",
     "NWD Verb",
     "NWD Delay",
-    "NWD Trim"
+    "NWD Trim",
+    "NWD Mix Rack"
    ],
    "price": "",
    "buy": ""
@@ -305,11 +328,23 @@
     "ALI-COMP",
     "NWD Channel",
     "NWD Verb",
-    "NWD Delay"
+    "NWD Delay",
+    "NWD Mix Rack"
    ],
    "price": "",
    "buy": ""
   }
  ],
- "news": []
+ "news": [],
+ "center": {
+  "version": "0.1.0",
+  "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Center-0.1.0/NWD-Center-Setup-0.1.0.exe",
+  "mac": "",
+  "notes": [
+   {
+    "pt": "Primeira versão para testes.",
+    "en": "First version for testing."
+   }
+  ]
+ }
 }
