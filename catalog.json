@@ -217,16 +217,16 @@
     "pt": "Master completo: EQ, dinâmica, saturação, estéreo, limiter e match.",
     "en": "Complete mastering: EQ, dynamics, saturation, stereo, limiter and match."
    },
-   "version": "0.1.1",
-   "date": "2026-12-16",
+   "version": "0.1.2",
+   "date": "2026-12-18",
    "size": "14 MB",
    "notes": [
     {
-     "pt": "Licença presa ao computador e Conta NWD.",
-     "en": "Licence bound to the computer and NWD account."
+     "pt": "MasterPro: presets completos e telas ao vivo. AutoMix: Solo, Specialist Plus, Phase Align e Guitar Pair. Linha FLUX em VST3.",
+     "en": "MasterPro: full presets and live screens. AutoMix: Solo, Specialist Plus, Phase Align and Guitar Pair. FLUX line as VST3."
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-MasterPro-0.1.1/NWD-MasterPro-0.1.1-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-MasterPro-0.1.2/NWD-MasterPro-0.1.2-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-MasterPro-0.1.1/NWD-MasterPro-0.1.1-mac.zip",
    "image": "masterpro",
    "comingSoon": false
@@ -267,16 +267,16 @@
     "pt": "Uma instância por faixa e uma no master: a mix se equilibra sozinha.",
     "en": "One instance per track and one on the master: the mix balances itself."
    },
-   "version": "0.1.1",
-   "date": "2026-12-16",
+   "version": "0.1.2",
+   "date": "2026-12-18",
    "size": "20 MB",
    "notes": [
     {
-     "pt": "Licença presa ao computador e Conta NWD.",
-     "en": "Licence bound to the computer and NWD account."
+     "pt": "MasterPro: presets completos e telas ao vivo. AutoMix: Solo, Specialist Plus, Phase Align e Guitar Pair. Linha FLUX em VST3.",
+     "en": "MasterPro: full presets and live screens. AutoMix: Solo, Specialist Plus, Phase Align and Guitar Pair. FLUX line as VST3."
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-AutoMix-0.1.1/NWD-AutoMix-0.1.1-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-AutoMix-0.1.2/NWD-AutoMix-0.1.2-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-AutoMix-0.1.1/NWD-AutoMix-0.1.1-mac.zip",
    "image": "automix",
    "comingSoon": false
@@ -301,6 +301,1387 @@
    "image": "",
    "comingSoon": true,
    "gift": true
+  },
+  {
+   "id": "nwd.clearvoice",
+   "name": "Clear-Voice",
+   "subtitle": "Noise & Room Restoration",
+   "area": "audio",
+   "type": "fluxaudio",
+   "builtIn": true,
+   "gift": true,
+   "category": "FLUX",
+   "group": "fluxaudio",
+   "accent": "#2BE3B4",
+   "kind": {
+    "pt": "Restauração",
+    "en": "Restoration"
+   },
+   "description": {
+    "pt": "Restauração de voz: tira ruído (com LEARN), eco da sala, estalos e zumbido 50/60 Hz.",
+    "en": "Voice restoration: removes noise (with LEARN), room echo, clicks and 50/60 Hz hum."
+   },
+   "version": "0.1.2",
+   "date": "2026-12-18",
+   "size": "9 MB",
+   "notes": [
+    {
+     "pt": "MasterPro: presets completos e telas ao vivo. AutoMix: Solo, Specialist Plus, Phase Align e Guitar Pair. Linha FLUX em VST3.",
+     "en": "MasterPro: full presets and live screens. AutoMix: Solo, Specialist Plus, Phase Align and Guitar Pair. FLUX line as VST3."
+    }
+   ],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/FLUX-Clear-Voice-0.1.2/FLUX-Clear-Voice-0.1.2-win.zip",
+   "mac": "",
+   "image": "flux_clearvoice",
+   "comingSoon": false,
+   "params": [
+    {
+     "id": "denoise",
+     "label": "De-Noise",
+     "unit": "%",
+     "min": 0.0,
+     "max": 100.0,
+     "default": 72.0,
+     "step": 1.0
+    },
+    {
+     "id": "dereverb",
+     "label": "De-Reverb",
+     "unit": "%",
+     "min": 0.0,
+     "max": 100.0,
+     "default": 45.0,
+     "step": 1.0
+    },
+    {
+     "id": "declick",
+     "label": "De-Click",
+     "unit": "%",
+     "min": 0.0,
+     "max": 100.0,
+     "default": 30.0,
+     "step": 1.0
+    },
+    {
+     "id": "dehum",
+     "label": "De-Hum",
+     "unit": "%",
+     "min": 0.0,
+     "max": 100.0,
+     "default": 50.0,
+     "step": 1.0
+    },
+    {
+     "id": "threshold",
+     "label": "Threshold",
+     "unit": "dB",
+     "min": -40.0,
+     "max": 0.0,
+     "default": -18.0,
+     "step": 0.5
+    },
+    {
+     "id": "voiceRecovery",
+     "label": "Voice Recovery",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    },
+    {
+     "id": "roomRepair",
+     "label": "Room Repair",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    },
+    {
+     "id": "ambience",
+     "label": "Ambience",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    },
+    {
+     "id": "learn",
+     "label": "Learn",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    },
+    {
+     "id": "hipass",
+     "label": "Hi-Pass",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    },
+    {
+     "id": "speechBoost",
+     "label": "Speech Boost",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    },
+    {
+     "id": "bypass",
+     "label": "Bypass",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    }
+   ]
+  },
+  {
+   "id": "nwd.eqx",
+   "name": "EQ-X",
+   "subtitle": "7-Band Dynamic Equalizer",
+   "area": "audio",
+   "type": "fluxaudio",
+   "builtIn": true,
+   "gift": true,
+   "category": "FLUX",
+   "group": "fluxaudio",
+   "accent": "#2CD9EC",
+   "kind": {
+    "pt": "Equalizador",
+    "en": "Equalizer"
+   },
+   "description": {
+    "pt": "Equalizador dinâmico de 7 bandas, fase linear, Mid/Side.",
+    "en": "7-band dynamic equalizer, linear phase, Mid/Side."
+   },
+   "version": "0.1.2",
+   "date": "2026-12-18",
+   "size": "9 MB",
+   "notes": [
+    {
+     "pt": "MasterPro: presets completos e telas ao vivo. AutoMix: Solo, Specialist Plus, Phase Align e Guitar Pair. Linha FLUX em VST3.",
+     "en": "MasterPro: full presets and live screens. AutoMix: Solo, Specialist Plus, Phase Align and Guitar Pair. FLUX line as VST3."
+    }
+   ],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/FLUX-EQ-X-0.1.2/FLUX-EQ-X-0.1.2-win.zip",
+   "mac": "",
+   "image": "flux_eqx",
+   "comingSoon": false,
+   "params": [
+    {
+     "id": "f1",
+     "label": "Banda 1 freq",
+     "unit": "Hz",
+     "min": 20.0,
+     "max": 20000.0,
+     "default": 30.0,
+     "step": 1.0
+    },
+    {
+     "id": "g1",
+     "label": "Banda 1 ganho",
+     "unit": "dB",
+     "min": -24.0,
+     "max": 24.0,
+     "default": -8.0,
+     "step": 0.1
+    },
+    {
+     "id": "q1",
+     "label": "Banda 1 Q",
+     "unit": "",
+     "min": 0.1,
+     "max": 18.0,
+     "default": 0.7,
+     "step": 0.01
+    },
+    {
+     "id": "f2",
+     "label": "Banda 2 freq",
+     "unit": "Hz",
+     "min": 20.0,
+     "max": 20000.0,
+     "default": 75.0,
+     "step": 1.0
+    },
+    {
+     "id": "g2",
+     "label": "Banda 2 ganho",
+     "unit": "dB",
+     "min": -24.0,
+     "max": 24.0,
+     "default": 6.0,
+     "step": 0.1
+    },
+    {
+     "id": "q2",
+     "label": "Banda 2 Q",
+     "unit": "",
+     "min": 0.1,
+     "max": 18.0,
+     "default": 1.0,
+     "step": 0.01
+    },
+    {
+     "id": "f3",
+     "label": "Banda 3 freq",
+     "unit": "Hz",
+     "min": 20.0,
+     "max": 20000.0,
+     "default": 200.0,
+     "step": 1.0
+    },
+    {
+     "id": "g3",
+     "label": "Banda 3 ganho",
+     "unit": "dB",
+     "min": -24.0,
+     "max": 24.0,
+     "default": 0.0,
+     "step": 0.1
+    },
+    {
+     "id": "q3",
+     "label": "Banda 3 Q",
+     "unit": "",
+     "min": 0.1,
+     "max": 18.0,
+     "default": 1.0,
+     "step": 0.01
+    },
+    {
+     "id": "f4",
+     "label": "Banda 4 freq",
+     "unit": "Hz",
+     "min": 20.0,
+     "max": 20000.0,
+     "default": 500.0,
+     "step": 1.0
+    },
+    {
+     "id": "g4",
+     "label": "Banda 4 ganho",
+     "unit": "dB",
+     "min": -24.0,
+     "max": 24.0,
+     "default": -4.0,
+     "step": 0.1
+    },
+    {
+     "id": "q4",
+     "label": "Banda 4 Q",
+     "unit": "",
+     "min": 0.1,
+     "max": 18.0,
+     "default": 1.2,
+     "step": 0.01
+    },
+    {
+     "id": "f5",
+     "label": "Banda 5 freq",
+     "unit": "Hz",
+     "min": 20.0,
+     "max": 20000.0,
+     "default": 1200.0,
+     "step": 1.0
+    },
+    {
+     "id": "g5",
+     "label": "Banda 5 ganho",
+     "unit": "dB",
+     "min": -24.0,
+     "max": 24.0,
+     "default": 2.4,
+     "step": 0.1
+    },
+    {
+     "id": "q5",
+     "label": "Banda 5 Q",
+     "unit": "",
+     "min": 0.1,
+     "max": 18.0,
+     "default": 1.8,
+     "step": 0.01
+    },
+    {
+     "id": "f6",
+     "label": "Banda 6 freq",
+     "unit": "Hz",
+     "min": 20.0,
+     "max": 20000.0,
+     "default": 3200.0,
+     "step": 1.0
+    },
+    {
+     "id": "g6",
+     "label": "Banda 6 ganho",
+     "unit": "dB",
+     "min": -24.0,
+     "max": 24.0,
+     "default": 8.0,
+     "step": 0.1
+    },
+    {
+     "id": "q6",
+     "label": "Banda 6 Q",
+     "unit": "",
+     "min": 0.1,
+     "max": 18.0,
+     "default": 1.0,
+     "step": 0.01
+    },
+    {
+     "id": "f7",
+     "label": "Banda 7 freq",
+     "unit": "Hz",
+     "min": 20.0,
+     "max": 20000.0,
+     "default": 10000.0,
+     "step": 1.0
+    },
+    {
+     "id": "g7",
+     "label": "Banda 7 ganho",
+     "unit": "dB",
+     "min": -24.0,
+     "max": 24.0,
+     "default": 4.0,
+     "step": 0.1
+    },
+    {
+     "id": "q7",
+     "label": "Banda 7 Q",
+     "unit": "",
+     "min": 0.1,
+     "max": 18.0,
+     "default": 0.7,
+     "step": 0.01
+    },
+    {
+     "id": "dynRange",
+     "label": "Dynamic EQ",
+     "unit": "dB",
+     "min": 0.0,
+     "max": 18.0,
+     "default": 3.5,
+     "step": 0.1
+    },
+    {
+     "id": "threshold",
+     "label": "Threshold",
+     "unit": "dB",
+     "min": -60.0,
+     "max": 0.0,
+     "default": -16.0,
+     "step": 0.1
+    },
+    {
+     "id": "attack",
+     "label": "Attack",
+     "unit": "ms",
+     "min": 0.1,
+     "max": 200.0,
+     "default": 12.0,
+     "step": 0.1
+    },
+    {
+     "id": "release",
+     "label": "Release",
+     "unit": "ms",
+     "min": 5.0,
+     "max": 2000.0,
+     "default": 80.0,
+     "step": 1.0
+    },
+    {
+     "id": "hpf",
+     "label": "HPF",
+     "unit": "Hz",
+     "min": 10.0,
+     "max": 1000.0,
+     "default": 40.0,
+     "step": 1.0
+    },
+    {
+     "id": "lpf",
+     "label": "LPF",
+     "unit": "Hz",
+     "min": 1000.0,
+     "max": 22000.0,
+     "default": 18000.0,
+     "step": 10.0
+    },
+    {
+     "id": "selected",
+     "label": "Banda escolhida",
+     "unit": "",
+     "min": 1.0,
+     "max": 7.0,
+     "default": 5.0,
+     "step": 1.0
+    },
+    {
+     "id": "dynamic",
+     "label": "Dynamic",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 1.0
+    },
+    {
+     "id": "midSide",
+     "label": "Mid / Side",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    },
+    {
+     "id": "linearPhase",
+     "label": "Linear Phase",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    },
+    {
+     "id": "bypass",
+     "label": "Bypass",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    }
+   ]
+  },
+  {
+   "id": "nwd.compd",
+   "name": "Comp-D",
+   "subtitle": "FET Bus Compressor & Dynamics",
+   "area": "audio",
+   "type": "fluxaudio",
+   "builtIn": true,
+   "gift": true,
+   "category": "FLUX",
+   "group": "fluxaudio",
+   "accent": "#FFA41F",
+   "kind": {
+    "pt": "Dinâmica",
+    "en": "Dynamics"
+   },
+   "description": {
+    "pt": "Compressor FET de barramento.",
+    "en": "FET bus compressor."
+   },
+   "version": "0.1.2",
+   "date": "2026-12-18",
+   "size": "9 MB",
+   "notes": [
+    {
+     "pt": "MasterPro: presets completos e telas ao vivo. AutoMix: Solo, Specialist Plus, Phase Align e Guitar Pair. Linha FLUX em VST3.",
+     "en": "MasterPro: full presets and live screens. AutoMix: Solo, Specialist Plus, Phase Align and Guitar Pair. FLUX line as VST3."
+    }
+   ],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/FLUX-Comp-D-0.1.2/FLUX-Comp-D-0.1.2-win.zip",
+   "mac": "",
+   "image": "flux_compd",
+   "comingSoon": false,
+   "params": [
+    {
+     "id": "threshold",
+     "label": "Threshold",
+     "unit": "dB",
+     "min": -60.0,
+     "max": 0.0,
+     "default": -18.5,
+     "step": 0.1
+    },
+    {
+     "id": "ratio",
+     "label": "Ratio",
+     "unit": ":1",
+     "min": 1.0,
+     "max": 20.0,
+     "default": 4.0,
+     "step": 0.1
+    },
+    {
+     "id": "knee",
+     "label": "Knee",
+     "unit": "dB",
+     "min": 0.0,
+     "max": 12.0,
+     "default": 8.0,
+     "step": 0.1
+    },
+    {
+     "id": "attack",
+     "label": "Attack",
+     "unit": "ms",
+     "min": 0.05,
+     "max": 100.0,
+     "default": 10.0,
+     "step": 0.05
+    },
+    {
+     "id": "release",
+     "label": "Release",
+     "unit": "ms",
+     "min": 10.0,
+     "max": 2000.0,
+     "default": 120.0,
+     "step": 1.0
+    },
+    {
+     "id": "makeup",
+     "label": "Makeup",
+     "unit": "dB",
+     "min": 0.0,
+     "max": 24.0,
+     "default": 4.2,
+     "step": 0.1
+    },
+    {
+     "id": "mix",
+     "label": "Mix",
+     "unit": "%",
+     "min": 0.0,
+     "max": 100.0,
+     "default": 75.0,
+     "step": 1.0
+    },
+    {
+     "id": "sidechain",
+     "label": "Sidechain HPF",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 1.0
+    },
+    {
+     "id": "autoRelease",
+     "label": "Auto Release",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    },
+    {
+     "id": "stereo",
+     "label": "Stereo (canais independentes)",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    },
+    {
+     "id": "bypass",
+     "label": "Bypass",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    }
+   ]
+  },
+  {
+   "id": "nwd.limitx",
+   "name": "Limit-X",
+   "subtitle": "True Peak Limiter & Maximizer",
+   "area": "audio",
+   "type": "fluxaudio",
+   "builtIn": true,
+   "gift": true,
+   "category": "FLUX",
+   "group": "fluxaudio",
+   "accent": "#FF4A5E",
+   "kind": {
+    "pt": "Dinâmica",
+    "en": "Dynamics"
+   },
+   "description": {
+    "pt": "Limitador true peak, mostra dBTP e LUFS.",
+    "en": "True peak limiter, shows dBTP and LUFS."
+   },
+   "version": "0.1.2",
+   "date": "2026-12-18",
+   "size": "9 MB",
+   "notes": [
+    {
+     "pt": "MasterPro: presets completos e telas ao vivo. AutoMix: Solo, Specialist Plus, Phase Align e Guitar Pair. Linha FLUX em VST3.",
+     "en": "MasterPro: full presets and live screens. AutoMix: Solo, Specialist Plus, Phase Align and Guitar Pair. FLUX line as VST3."
+    }
+   ],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/FLUX-Limit-X-0.1.2/FLUX-Limit-X-0.1.2-win.zip",
+   "mac": "",
+   "image": "flux_limitx",
+   "comingSoon": false,
+   "params": [
+    {
+     "id": "ceiling",
+     "label": "Ceiling",
+     "unit": "dB",
+     "min": -12.0,
+     "max": 0.0,
+     "default": -1.0,
+     "step": 0.1
+    },
+    {
+     "id": "gain",
+     "label": "Gain / Threshold",
+     "unit": "dB",
+     "min": 0.0,
+     "max": 24.0,
+     "default": 6.5,
+     "step": 0.1
+    },
+    {
+     "id": "release",
+     "label": "Release",
+     "unit": "ms",
+     "min": 1.0,
+     "max": 1000.0,
+     "default": 200.0,
+     "step": 1.0
+    },
+    {
+     "id": "autoRelease",
+     "label": "Release automático",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 1.0
+    },
+    {
+     "id": "lookahead",
+     "label": "Lookahead",
+     "unit": "ms",
+     "min": 0.1,
+     "max": 10.0,
+     "default": 1.5,
+     "step": 0.1
+    },
+    {
+     "id": "transients",
+     "label": "Transients",
+     "unit": "%",
+     "min": 0.0,
+     "max": 100.0,
+     "default": 50.0,
+     "step": 1.0
+    },
+    {
+     "id": "oversampling",
+     "label": "Oversampling",
+     "unit": "",
+     "min": 0.0,
+     "max": 3.0,
+     "default": 2.0,
+     "step": 1.0
+    },
+    {
+     "id": "truePeak",
+     "label": "True Peak",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 1.0
+    },
+    {
+     "id": "meterMode",
+     "label": "Meter Mode",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    },
+    {
+     "id": "link",
+     "label": "Link",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    },
+    {
+     "id": "bypass",
+     "label": "Bypass",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    }
+   ]
+  },
+  {
+   "id": "nwd.spaceverb",
+   "name": "Space-Verb",
+   "subtitle": "Immersive Space & Analog Saturation",
+   "area": "audio",
+   "type": "fluxaudio",
+   "builtIn": true,
+   "gift": true,
+   "category": "FLUX",
+   "group": "fluxaudio",
+   "accent": "#C77DFF",
+   "kind": {
+    "pt": "Ambiência",
+    "en": "Ambience"
+   },
+   "description": {
+    "pt": "Reverb com saturação analógica.",
+    "en": "Reverb with analog saturation."
+   },
+   "version": "0.1.2",
+   "date": "2026-12-18",
+   "size": "9 MB",
+   "notes": [
+    {
+     "pt": "MasterPro: presets completos e telas ao vivo. AutoMix: Solo, Specialist Plus, Phase Align e Guitar Pair. Linha FLUX em VST3.",
+     "en": "MasterPro: full presets and live screens. AutoMix: Solo, Specialist Plus, Phase Align and Guitar Pair. FLUX line as VST3."
+    }
+   ],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/FLUX-Space-Verb-0.1.2/FLUX-Space-Verb-0.1.2-win.zip",
+   "mac": "",
+   "image": "flux_spaceverb",
+   "comingSoon": false,
+   "params": [
+    {
+     "id": "decay",
+     "label": "Decay",
+     "unit": "s",
+     "min": 0.1,
+     "max": 20.0,
+     "default": 2.4,
+     "step": 0.1
+    },
+    {
+     "id": "size",
+     "label": "Size",
+     "unit": "m³",
+     "min": 5.0,
+     "max": 500.0,
+     "default": 60.0,
+     "step": 1.0
+    },
+    {
+     "id": "predelay",
+     "label": "Pre-Delay",
+     "unit": "ms",
+     "min": 0.0,
+     "max": 250.0,
+     "default": 18.0,
+     "step": 1.0
+    },
+    {
+     "id": "diffusion",
+     "label": "Diffusion",
+     "unit": "%",
+     "min": 0.0,
+     "max": 100.0,
+     "default": 85.0,
+     "step": 1.0
+    },
+    {
+     "id": "damping",
+     "label": "Damping",
+     "unit": "%",
+     "min": 0.0,
+     "max": 100.0,
+     "default": 40.0,
+     "step": 1.0
+    },
+    {
+     "id": "drive",
+     "label": "Drive",
+     "unit": "%",
+     "min": 0.0,
+     "max": 100.0,
+     "default": 25.0,
+     "step": 1.0
+    },
+    {
+     "id": "mix",
+     "label": "Mix",
+     "unit": "%",
+     "min": 0.0,
+     "max": 100.0,
+     "default": 35.0,
+     "step": 1.0
+    },
+    {
+     "id": "spaceMode",
+     "label": "Space Mode",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 1.0
+    },
+    {
+     "id": "analogColor",
+     "label": "Analog Color",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    },
+    {
+     "id": "stereoWide",
+     "label": "Stereo Wide",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    },
+    {
+     "id": "bypass",
+     "label": "Bypass",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    }
+   ]
+  },
+  {
+   "id": "nwd.meterpro",
+   "name": "Meter-Pro",
+   "subtitle": "Loudness & Spectral Metering",
+   "area": "audio",
+   "type": "fluxaudio",
+   "builtIn": true,
+   "gift": true,
+   "category": "FLUX",
+   "group": "fluxaudio",
+   "accent": "#7CF56A",
+   "kind": {
+    "pt": "Medição",
+    "en": "Metering"
+   },
+   "description": {
+    "pt": "Medidor de loudness (EBU R128), true peak, espectro e fase.",
+    "en": "Loudness meter (EBU R128), true peak, spectrum and phase."
+   },
+   "version": "0.1.2",
+   "date": "2026-12-18",
+   "size": "9 MB",
+   "notes": [
+    {
+     "pt": "MasterPro: presets completos e telas ao vivo. AutoMix: Solo, Specialist Plus, Phase Align e Guitar Pair. Linha FLUX em VST3.",
+     "en": "MasterPro: full presets and live screens. AutoMix: Solo, Specialist Plus, Phase Align and Guitar Pair. FLUX line as VST3."
+    }
+   ],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/FLUX-Meter-Pro-0.1.2/FLUX-Meter-Pro-0.1.2-win.zip",
+   "mac": "",
+   "image": "flux_meterpro",
+   "comingSoon": false,
+   "params": [
+    {
+     "id": "weighting",
+     "label": "Weighting",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    },
+    {
+     "id": "peakHold",
+     "label": "Peak Hold",
+     "unit": "",
+     "min": 0.0,
+     "max": 3.0,
+     "default": 3.0,
+     "step": 1.0
+    },
+    {
+     "id": "target",
+     "label": "Target LUFS",
+     "unit": "LUFS",
+     "min": -36.0,
+     "max": -6.0,
+     "default": -14.0,
+     "step": 0.5
+    },
+    {
+     "id": "window",
+     "label": "Window",
+     "unit": "",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 1.0
+    },
+    {
+     "id": "correlation",
+     "label": "Correlation (resposta)",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    },
+    {
+     "id": "resetCount",
+     "label": "Reset",
+     "unit": "",
+     "min": 0.0,
+     "max": 1000000000.0,
+     "default": 0.0,
+     "step": 1.0
+    },
+    {
+     "id": "monoCheck",
+     "label": "Mono Check",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    },
+    {
+     "id": "bypass",
+     "label": "Bypass",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    }
+   ]
+  },
+  {
+   "id": "nwd.preamp",
+   "name": "Pre-Amp & Trim",
+   "subtitle": "Tube Preamp & Gain Staging",
+   "area": "audio",
+   "type": "fluxaudio",
+   "builtIn": true,
+   "gift": true,
+   "category": "FLUX",
+   "group": "fluxaudio",
+   "accent": "#5BE38D",
+   "kind": {
+    "pt": "Ganho",
+    "en": "Gain"
+   },
+   "description": {
+    "pt": "Pré de válvula, transistor ou fita, mais ganho.",
+    "en": "Tube, transistor or tape preamp, plus gain."
+   },
+   "version": "0.1.2",
+   "date": "2026-12-18",
+   "size": "9 MB",
+   "notes": [
+    {
+     "pt": "MasterPro: presets completos e telas ao vivo. AutoMix: Solo, Specialist Plus, Phase Align e Guitar Pair. Linha FLUX em VST3.",
+     "en": "MasterPro: full presets and live screens. AutoMix: Solo, Specialist Plus, Phase Align and Guitar Pair. FLUX line as VST3."
+    }
+   ],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/FLUX-Pre-Amp-0.1.2/FLUX-Pre-Amp-0.1.2-win.zip",
+   "mac": "",
+   "image": "flux_preamp",
+   "comingSoon": false,
+   "params": [
+    {
+     "id": "drive",
+     "label": "Pre-Amp Drive",
+     "unit": "dB",
+     "min": 0.0,
+     "max": 30.0,
+     "default": 14.5,
+     "step": 0.1
+    },
+    {
+     "id": "mode",
+     "label": "Preamp Mode",
+     "unit": "",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.0,
+     "step": 1.0
+    },
+    {
+     "id": "width",
+     "label": "Width",
+     "unit": "%",
+     "min": 0.0,
+     "max": 200.0,
+     "default": 100.0,
+     "step": 1.0
+    },
+    {
+     "id": "warmth",
+     "label": "Warmth",
+     "unit": "%",
+     "min": 0.0,
+     "max": 100.0,
+     "default": 55.0,
+     "step": 1.0
+    },
+    {
+     "id": "bias",
+     "label": "Bias",
+     "unit": "%",
+     "min": 0.0,
+     "max": 100.0,
+     "default": 50.0,
+     "step": 1.0
+    },
+    {
+     "id": "saturation",
+     "label": "Saturation",
+     "unit": "%",
+     "min": 0.0,
+     "max": 100.0,
+     "default": 45.0,
+     "step": 1.0
+    },
+    {
+     "id": "oversampling",
+     "label": "Oversampling",
+     "unit": "",
+     "min": 0.0,
+     "max": 3.0,
+     "default": 1.0,
+     "step": 1.0
+    },
+    {
+     "id": "character",
+     "label": "Character",
+     "unit": "%",
+     "min": 0.0,
+     "max": 100.0,
+     "default": 65.0,
+     "step": 1.0
+    },
+    {
+     "id": "hpf",
+     "label": "HPF / Low Cut",
+     "unit": "Hz",
+     "min": 10.0,
+     "max": 500.0,
+     "default": 30.0,
+     "step": 1.0
+    },
+    {
+     "id": "trim",
+     "label": "Trim",
+     "unit": "dB",
+     "min": -24.0,
+     "max": 24.0,
+     "default": -2.4,
+     "step": 0.1
+    },
+    {
+     "id": "lpf",
+     "label": "LPF / High Cut",
+     "unit": "Hz",
+     "min": 2000.0,
+     "max": 22000.0,
+     "default": 18000.0,
+     "step": 10.0
+    },
+    {
+     "id": "link",
+     "label": "Link (ganho automático)",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 1.0
+    },
+    {
+     "id": "polarity",
+     "label": "Pol (Phase)",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    },
+    {
+     "id": "mono",
+     "label": "Mono",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    },
+    {
+     "id": "bypass",
+     "label": "Bypass",
+     "unit": "",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 1.0
+    }
+   ]
+  },
+  {
+   "id": "NWD X-Strip",
+   "category": "Categoria 1",
+   "kind": {
+    "pt": "Console Analógico Híbrido",
+    "en": "Hybrid Analog Console"
+   },
+   "description": {
+    "pt": "Pré com 4 circuitos (Limpo, Console, Classe A, Válvula), HPF, gate, EQ de 4 bandas, compressor e fader.",
+    "en": "Preamp with 4 circuits (Clean, Console, Class A, Tube), HPF, gate, 4-band EQ, compressor and fader."
+   },
+   "version": "",
+   "date": "",
+   "size": "",
+   "notes": [],
+   "win": "",
+   "mac": "",
+   "image": "xstrip",
+   "comingSoon": true
+  },
+  {
+   "id": "Halation & Bloom",
+   "category": "Video",
+   "kind": {
+    "pt": "Ótica & Lentes",
+    "en": "Optics & Lenses"
+   },
+   "description": {
+    "pt": "Brilho de filme em volta das luzes.",
+    "en": "Film glow around highlights."
+   },
+   "version": "",
+   "date": "",
+   "size": "",
+   "notes": [],
+   "win": "",
+   "mac": "",
+   "image": "video-halation",
+   "comingSoon": true,
+   "name": "Halation & Bloom",
+   "area": "video",
+   "type": "plugin",
+   "group": "optics"
+  },
+  {
+   "id": "Lens & Diopter Blur",
+   "category": "Video",
+   "kind": {
+    "pt": "Ótica & Lentes",
+    "en": "Optics & Lenses"
+   },
+   "description": {
+    "pt": "Desfoque de lente e dioptria.",
+    "en": "Lens and split-diopter blur."
+   },
+   "version": "",
+   "date": "",
+   "size": "",
+   "notes": [],
+   "win": "",
+   "mac": "",
+   "image": "video-lens",
+   "comingSoon": true,
+   "name": "Lens & Diopter Blur",
+   "area": "video",
+   "type": "plugin",
+   "group": "optics"
+  },
+  {
+   "id": "Anamorphic Flare & Streak",
+   "category": "Video",
+   "kind": {
+    "pt": "Ótica & Lentes",
+    "en": "Optics & Lenses"
+   },
+   "description": {
+    "pt": "Flares e riscos anamórficos.",
+    "en": "Anamorphic flares and streaks."
+   },
+   "version": "",
+   "date": "",
+   "size": "",
+   "notes": [],
+   "win": "",
+   "mac": "",
+   "image": "video-flare",
+   "comingSoon": true,
+   "name": "Anamorphic Flare & Streak",
+   "area": "video",
+   "type": "plugin",
+   "group": "optics"
+  },
+  {
+   "id": "Color Density & Subtractive Mix",
+   "category": "Video",
+   "kind": {
+    "pt": "Cor & Filme",
+    "en": "Colour & Film"
+   },
+   "description": {
+    "pt": "Densidade de cor como película.",
+    "en": "Film-like colour density."
+   },
+   "version": "",
+   "date": "",
+   "size": "",
+   "notes": [],
+   "win": "",
+   "mac": "",
+   "image": "video-wheels",
+   "comingSoon": true,
+   "name": "Color Density & Subtractive Mix",
+   "area": "video",
+   "type": "plugin",
+   "group": "color"
+  },
+  {
+   "id": "Film Grain & Gate Weave",
+   "category": "Video",
+   "kind": {
+    "pt": "Cor & Filme",
+    "en": "Colour & Film"
+   },
+   "description": {
+    "pt": "Grão e balanço de projetor.",
+    "en": "Grain and gate weave."
+   },
+   "version": "",
+   "date": "",
+   "size": "",
+   "notes": [],
+   "win": "",
+   "mac": "",
+   "image": "video-grain",
+   "comingSoon": true,
+   "name": "Film Grain & Gate Weave",
+   "area": "video",
+   "type": "plugin",
+   "group": "color"
+  },
+  {
+   "id": "One-Knob Look & Mood Shift",
+   "category": "Video",
+   "kind": {
+    "pt": "Cor & Filme",
+    "en": "Colour & Film"
+   },
+   "description": {
+    "pt": "Um botão muda o clima da imagem.",
+    "en": "One knob shifts the mood."
+   },
+   "version": "",
+   "date": "",
+   "size": "",
+   "notes": [],
+   "win": "",
+   "mac": "",
+   "image": "video-look",
+   "comingSoon": true,
+   "name": "One-Knob Look & Mood Shift",
+   "area": "video",
+   "type": "plugin",
+   "group": "color"
+  },
+  {
+   "id": "Shutter Motion Blur",
+   "category": "Video",
+   "kind": {
+    "pt": "Movimento & IA",
+    "en": "Motion & AI"
+   },
+   "description": {
+    "pt": "Borrão de movimento de obturador.",
+    "en": "Shutter-angle motion blur."
+   },
+   "version": "",
+   "date": "",
+   "size": "",
+   "notes": [],
+   "win": "",
+   "mac": "",
+   "image": "video-trails",
+   "comingSoon": true,
+   "name": "Shutter Motion Blur",
+   "area": "video",
+   "type": "plugin",
+   "group": "motion"
+  },
+  {
+   "id": "Smart Auto-Reframe AI",
+   "category": "Video",
+   "kind": {
+    "pt": "Movimento & IA",
+    "en": "Motion & AI"
+   },
+   "description": {
+    "pt": "Reenquadra sozinho para vertical.",
+    "en": "Reframes to vertical by itself."
+   },
+   "version": "",
+   "date": "",
+   "size": "",
+   "notes": [],
+   "win": "",
+   "mac": "",
+   "image": "video-reframe",
+   "comingSoon": true,
+   "name": "Smart Auto-Reframe AI",
+   "area": "video",
+   "type": "plugin",
+   "group": "motion"
+  },
+  {
+   "id": "Raio-X",
+   "category": "Categoria 1",
+   "kind": {
+    "pt": "Analisador",
+    "en": "Analyzer"
+   },
+   "description": {
+    "pt": "Mede e explica o que um plugin faz: frequência, fase, harmônicos, dinâmica e latência, com comparação entre plugins.",
+    "en": "Measures and explains what a plugin does: frequency, phase, harmonics, dynamics and latency, with plugin comparison."
+   },
+   "version": "",
+   "date": "",
+   "size": "",
+   "notes": [],
+   "win": "",
+   "mac": "",
+   "image": "raiox",
+   "comingSoon": false,
+   "name": "Raio-X",
+   "area": "audio",
+   "type": "app",
+   "free": true
   }
  ],
  "bundles": [
@@ -337,8 +1718,16 @@
     "NWD AutoMix",
     "NWD ChronoBus",
     "NWD Channel",
+    "NWD X-Strip",
     "NWD MasterPro",
-    "NWD Mix Rack"
+    "NWD Mix Rack",
+    "nwd.clearvoice",
+    "nwd.eqx",
+    "nwd.compd",
+    "nwd.limitx",
+    "nwd.spaceverb",
+    "nwd.meterpro",
+    "nwd.preamp"
    ],
    "price": "",
    "buy": ""
@@ -361,7 +1750,14 @@
     "NWD Verb",
     "NWD Delay",
     "NWD Trim",
-    "NWD Mix Rack"
+    "NWD Mix Rack",
+    "nwd.clearvoice",
+    "nwd.eqx",
+    "nwd.compd",
+    "nwd.limitx",
+    "nwd.spaceverb",
+    "nwd.meterpro",
+    "nwd.preamp"
    ],
    "price": "",
    "buy": ""
@@ -382,9 +1778,17 @@
     "NEQ2",
     "ALI-COMP",
     "NWD Channel",
+    "NWD X-Strip",
     "NWD Verb",
     "NWD Delay",
-    "NWD Mix Rack"
+    "NWD Mix Rack",
+    "nwd.clearvoice",
+    "nwd.eqx",
+    "nwd.compd",
+    "nwd.limitx",
+    "nwd.spaceverb",
+    "nwd.meterpro",
+    "nwd.preamp"
    ],
    "price": "",
    "buy": ""
@@ -392,8 +1796,8 @@
  ],
  "news": [],
  "center": {
-  "version": "0.1.1",
-  "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Center-0.1.1/NWD-Center-Setup-0.1.1.exe",
+  "version": "0.1.2",
+  "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Center-0.1.2/NWD-Center-Setup-0.1.2.exe",
   "mac": "",
   "notes": [
    {
@@ -405,5 +1809,34 @@
  "account": {
   "url": "https://hujabdvfqcamjlrdtpjm.supabase.co",
   "anonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imh1amFiZHZmcWNhbWpscmR0cGptIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTczODgwNTMsImV4cCI6MjExMjk2NDA1M30.DA05wbysNDM3OLUa5GZzQ9XucVP3jexPT8-UAct07_A"
+ },
+ "videoGroups": [
+  {
+   "id": "optics",
+   "name": {
+    "pt": "Ótica & Lentes",
+    "en": "Optics & Lenses"
+   }
+  },
+  {
+   "id": "color",
+   "name": {
+    "pt": "Cor & Filme",
+    "en": "Colour & Film"
+   }
+  },
+  {
+   "id": "motion",
+   "name": {
+    "pt": "Movimento & IA",
+    "en": "Motion & AI"
+   }
+  }
+ ],
+ "lines": {
+  "fluxaudio": {
+   "name": "NWD FLUX PLUGINS",
+   "source": "nexus-flux, branch visual-novo, src/application/src/audio"
+  }
  }
 }
