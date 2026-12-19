@@ -1468,198 +1468,6 @@
    "comingSoon": true
   },
   {
-   "id": "Halation & Bloom",
-   "category": "Video",
-   "kind": {
-    "pt": "Ótica & Lentes",
-    "en": "Optics & Lenses"
-   },
-   "description": {
-    "pt": "Brilho de filme em volta das luzes.",
-    "en": "Film glow around highlights."
-   },
-   "version": "",
-   "date": "",
-   "size": "",
-   "notes": [],
-   "win": "",
-   "mac": "",
-   "image": "video-halation",
-   "comingSoon": true,
-   "name": "Halation & Bloom",
-   "area": "video",
-   "type": "plugin",
-   "group": "optics"
-  },
-  {
-   "id": "Lens & Diopter Blur",
-   "category": "Video",
-   "kind": {
-    "pt": "Ótica & Lentes",
-    "en": "Optics & Lenses"
-   },
-   "description": {
-    "pt": "Desfoque de lente e dioptria.",
-    "en": "Lens and split-diopter blur."
-   },
-   "version": "",
-   "date": "",
-   "size": "",
-   "notes": [],
-   "win": "",
-   "mac": "",
-   "image": "video-lens",
-   "comingSoon": true,
-   "name": "Lens & Diopter Blur",
-   "area": "video",
-   "type": "plugin",
-   "group": "optics"
-  },
-  {
-   "id": "Anamorphic Flare & Streak",
-   "category": "Video",
-   "kind": {
-    "pt": "Ótica & Lentes",
-    "en": "Optics & Lenses"
-   },
-   "description": {
-    "pt": "Flares e riscos anamórficos.",
-    "en": "Anamorphic flares and streaks."
-   },
-   "version": "",
-   "date": "",
-   "size": "",
-   "notes": [],
-   "win": "",
-   "mac": "",
-   "image": "video-flare",
-   "comingSoon": true,
-   "name": "Anamorphic Flare & Streak",
-   "area": "video",
-   "type": "plugin",
-   "group": "optics"
-  },
-  {
-   "id": "Color Density & Subtractive Mix",
-   "category": "Video",
-   "kind": {
-    "pt": "Cor & Filme",
-    "en": "Colour & Film"
-   },
-   "description": {
-    "pt": "Densidade de cor como película.",
-    "en": "Film-like colour density."
-   },
-   "version": "",
-   "date": "",
-   "size": "",
-   "notes": [],
-   "win": "",
-   "mac": "",
-   "image": "video-wheels",
-   "comingSoon": true,
-   "name": "Color Density & Subtractive Mix",
-   "area": "video",
-   "type": "plugin",
-   "group": "color"
-  },
-  {
-   "id": "Film Grain & Gate Weave",
-   "category": "Video",
-   "kind": {
-    "pt": "Cor & Filme",
-    "en": "Colour & Film"
-   },
-   "description": {
-    "pt": "Grão e balanço de projetor.",
-    "en": "Grain and gate weave."
-   },
-   "version": "",
-   "date": "",
-   "size": "",
-   "notes": [],
-   "win": "",
-   "mac": "",
-   "image": "video-grain",
-   "comingSoon": true,
-   "name": "Film Grain & Gate Weave",
-   "area": "video",
-   "type": "plugin",
-   "group": "color"
-  },
-  {
-   "id": "One-Knob Look & Mood Shift",
-   "category": "Video",
-   "kind": {
-    "pt": "Cor & Filme",
-    "en": "Colour & Film"
-   },
-   "description": {
-    "pt": "Um botão muda o clima da imagem.",
-    "en": "One knob shifts the mood."
-   },
-   "version": "",
-   "date": "",
-   "size": "",
-   "notes": [],
-   "win": "",
-   "mac": "",
-   "image": "video-look",
-   "comingSoon": true,
-   "name": "One-Knob Look & Mood Shift",
-   "area": "video",
-   "type": "plugin",
-   "group": "color"
-  },
-  {
-   "id": "Shutter Motion Blur",
-   "category": "Video",
-   "kind": {
-    "pt": "Movimento & IA",
-    "en": "Motion & AI"
-   },
-   "description": {
-    "pt": "Borrão de movimento de obturador.",
-    "en": "Shutter-angle motion blur."
-   },
-   "version": "",
-   "date": "",
-   "size": "",
-   "notes": [],
-   "win": "",
-   "mac": "",
-   "image": "video-trails",
-   "comingSoon": true,
-   "name": "Shutter Motion Blur",
-   "area": "video",
-   "type": "plugin",
-   "group": "motion"
-  },
-  {
-   "id": "Smart Auto-Reframe AI",
-   "category": "Video",
-   "kind": {
-    "pt": "Movimento & IA",
-    "en": "Motion & AI"
-   },
-   "description": {
-    "pt": "Reenquadra sozinho para vertical.",
-    "en": "Reframes to vertical by itself."
-   },
-   "version": "",
-   "date": "",
-   "size": "",
-   "notes": [],
-   "win": "",
-   "mac": "",
-   "image": "video-reframe",
-   "comingSoon": true,
-   "name": "Smart Auto-Reframe AI",
-   "area": "video",
-   "type": "plugin",
-   "group": "motion"
-  },
-  {
    "id": "Raio-X",
    "category": "Classic",
    "kind": {
@@ -1682,6 +1490,214 @@
    "area": "audio",
    "type": "app",
    "free": true
+  },
+  {
+   "id": "nwd.anamorphicflare",
+   "category": "Video",
+   "kind": {
+    "pt": "Ótica & Lentes",
+    "en": "Optics & Lenses"
+   },
+   "description": {
+    "pt": "Flares e riscos anamórficos.",
+    "en": "Anamorphic flares and streaks."
+   },
+   "version": "1.2.5",
+   "date": "2026-12-19",
+   "size": "113 KB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.anamorphicflare-1.2.5/anamorphic-flare.nwdfx",
+   "mac": "",
+   "image": "video-anamorphic-flare",
+   "comingSoon": false,
+   "name": "Anamorphic Flare & Streak",
+   "area": "video",
+   "type": "plugin",
+   "group": "optics",
+   "file": "anamorphic-flare.nwdfx",
+   "sha256": "d4bbd9fad1f2e60dbe543a0d34e4b552b223d03f43ad54093525166c91772a94"
+  },
+  {
+   "id": "nwd.autoreframe",
+   "category": "Video",
+   "kind": {
+    "pt": "Movimento & IA",
+    "en": "Motion & AI"
+   },
+   "description": {
+    "pt": "Reenquadra sozinho para vertical.",
+    "en": "Reframes to vertical by itself."
+   },
+   "version": "1.3.0",
+   "date": "2026-12-19",
+   "size": "110 KB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.autoreframe-1.3.0/auto-reframe.nwdfx",
+   "mac": "",
+   "image": "video-auto-reframe",
+   "comingSoon": false,
+   "name": "Smart Auto-Reframe AI",
+   "area": "video",
+   "type": "plugin",
+   "group": "motion",
+   "file": "auto-reframe.nwdfx",
+   "sha256": "1dac33340c3b1651a9cb17d09b78b93d2d55de30a839db51ed1178e10765c074"
+  },
+  {
+   "id": "nwd.colordensity",
+   "category": "Video",
+   "kind": {
+    "pt": "Cor & Filme",
+    "en": "Colour & Film"
+   },
+   "description": {
+    "pt": "Densidade de cor como película.",
+    "en": "Film-like colour density."
+   },
+   "version": "1.2.0",
+   "date": "2026-12-19",
+   "size": "64 KB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.colordensity-1.2.0/color-density.nwdfx",
+   "mac": "",
+   "image": "video-color-density",
+   "comingSoon": false,
+   "name": "Color Density & Subtractive Mix",
+   "area": "video",
+   "type": "plugin",
+   "group": "color",
+   "file": "color-density.nwdfx",
+   "sha256": "fa81133c590a99c47db1f40f003b544ebed979796feb887ffe48ddd759d7ad1d"
+  },
+  {
+   "id": "nwd.filmgrain",
+   "category": "Video",
+   "kind": {
+    "pt": "Cor & Filme",
+    "en": "Colour & Film"
+   },
+   "description": {
+    "pt": "Grão e balanço de projetor.",
+    "en": "Grain and gate weave."
+   },
+   "version": "1.1.0",
+   "date": "2026-12-19",
+   "size": "98 KB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.filmgrain-1.1.0/film-grain.nwdfx",
+   "mac": "",
+   "image": "video-film-grain",
+   "comingSoon": false,
+   "name": "Film Grain & Gate Weave",
+   "area": "video",
+   "type": "plugin",
+   "group": "color",
+   "file": "film-grain.nwdfx",
+   "sha256": "0423af14bb5c6e9019d1ce4205c518f6775d4b07598cc75382804ab0e868ae90"
+  },
+  {
+   "id": "nwd.halation",
+   "category": "Video",
+   "kind": {
+    "pt": "Ótica & Lentes",
+    "en": "Optics & Lenses"
+   },
+   "description": {
+    "pt": "Brilho de filme em volta das luzes.",
+    "en": "Film glow around highlights."
+   },
+   "version": "1.2.0",
+   "date": "2026-12-19",
+   "size": "108 KB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.halation-1.2.0/halation.nwdfx",
+   "mac": "",
+   "image": "video-halation",
+   "comingSoon": false,
+   "name": "Halation & Bloom Analog",
+   "area": "video",
+   "type": "plugin",
+   "group": "optics",
+   "file": "halation.nwdfx",
+   "sha256": "42d1a0d71f2dad115fb10e8b597fda7819e19f31d10271b3ede9f43a883d235f"
+  },
+  {
+   "id": "nwd.lensdiopter",
+   "category": "Video",
+   "kind": {
+    "pt": "Ótica & Lentes",
+    "en": "Optics & Lenses"
+   },
+   "description": {
+    "pt": "Desfoque de lente e dioptria.",
+    "en": "Lens and split-diopter blur."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "110 KB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.lensdiopter-1.0.0/lens-diopter.nwdfx",
+   "mac": "",
+   "image": "video-lens-diopter",
+   "comingSoon": false,
+   "name": "Lens & Diopter Blur",
+   "area": "video",
+   "type": "plugin",
+   "group": "optics",
+   "file": "lens-diopter.nwdfx",
+   "sha256": "f929cb62c99d632b03c40e4506595e0d8a13a33ddf44cca3ced0c6c4bd288413"
+  },
+  {
+   "id": "nwd.oneknob",
+   "category": "Video",
+   "kind": {
+    "pt": "Cor & Filme",
+    "en": "Colour & Film"
+   },
+   "description": {
+    "pt": "Um botão muda o clima da imagem.",
+    "en": "One knob shifts the mood."
+   },
+   "version": "1.0.2",
+   "date": "2026-12-19",
+   "size": "96 KB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.oneknob-1.0.2/one-knob.nwdfx",
+   "mac": "",
+   "image": "video-one-knob",
+   "comingSoon": false,
+   "name": "One-Knob Look & Mood Strip",
+   "area": "video",
+   "type": "plugin",
+   "group": "color",
+   "file": "one-knob.nwdfx",
+   "sha256": "d03568701cd2dd3bbfd5ac8c674b7204c5133eff09e9caba745ebe64dd47fbb0"
+  },
+  {
+   "id": "nwd.shuttermotion",
+   "category": "Video",
+   "kind": {
+    "pt": "Movimento & IA",
+    "en": "Motion & AI"
+   },
+   "description": {
+    "pt": "Borrão de movimento de obturador.",
+    "en": "Shutter-angle motion blur."
+   },
+   "version": "1.1.0",
+   "date": "2026-12-19",
+   "size": "102 KB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.shuttermotion-1.1.0/shutter-motion.nwdfx",
+   "mac": "",
+   "image": "video-shutter-motion",
+   "comingSoon": false,
+   "name": "Shutter Motion Blur",
+   "area": "video",
+   "type": "plugin",
+   "group": "motion",
+   "file": "shutter-motion.nwdfx",
+   "sha256": "d0c94df0a8b5a5849f0dda75ca3026a78e2b67ee48180446e75c5761e4c165bb"
   }
  ],
  "bundles": [
@@ -1821,7 +1837,7 @@
   {
    "id": "color",
    "name": {
-    "pt": "Cor & Filme",
+    "pt": "Cor & Película",
     "en": "Colour & Film"
    }
   },
