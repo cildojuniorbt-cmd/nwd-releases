@@ -1478,11 +1478,16 @@
     "pt": "Mede e explica o que um plugin faz: frequência, fase, harmônicos, dinâmica e latência, com comparação entre plugins.",
     "en": "Measures and explains what a plugin does: frequency, phase, harmonics, dynamics and latency, with plugin comparison."
    },
-   "version": "",
-   "date": "",
-   "size": "",
-   "notes": [],
-   "win": "",
+   "version": "0.1.0",
+   "date": "2026-12-19",
+   "size": "85 MB",
+   "notes": [
+    {
+     "pt": "Primeira versao",
+     "en": "First version"
+    }
+   ],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/Raio-X-0.1.0/Raio-X-0.1.0-win.zip",
    "mac": "",
    "image": "raiox",
    "comingSoon": false,
