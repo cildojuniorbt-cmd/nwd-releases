@@ -1703,6 +1703,370 @@
    "group": "motion",
    "file": "shutter-motion.nwdfx",
    "sha256": "d0c94df0a8b5a5849f0dda75ca3026a78e2b67ee48180446e75c5761e4c165bb"
+  },
+  {
+   "id": "nwd.camerashake",
+   "category": "Video",
+   "kind": {
+    "pt": "VFX",
+    "en": "VFX"
+   },
+   "description": {
+    "pt": "Tremido de câmera na mão ou de impacto.",
+    "en": "Handheld or impact camera shake."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "84 KB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.camerashake-1.0.0/camera-shake.nwdfx",
+   "mac": "",
+   "image": "video-camera-shake",
+   "comingSoon": false,
+   "name": "Camera Shake",
+   "area": "video",
+   "type": "plugin",
+   "group": "vfx",
+   "file": "camera-shake.nwdfx",
+   "sha256": "d7597f9a44462fc6d72fa5d6c21e327416a2c7c2df002a6fea718b12f34fcabd"
+  },
+  {
+   "id": "nwd.clarity",
+   "category": "Video",
+   "kind": {
+    "pt": "VFX",
+    "en": "VFX"
+   },
+   "description": {
+    "pt": "Nitidez e clareza de detalhes.",
+    "en": "Sharpness and detail clarity."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "89 KB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.clarity-1.0.0/clarity.nwdfx",
+   "mac": "",
+   "image": "video-clarity",
+   "comingSoon": false,
+   "name": "Nitidez & Clareza",
+   "area": "video",
+   "type": "plugin",
+   "group": "vfx",
+   "file": "clarity.nwdfx",
+   "sha256": "38e9ca60cd105764f4ee1d95d6ca4e9ab6cb42cecd18d33c6285ca58a695680a"
+  },
+  {
+   "id": "nwd.crttv",
+   "category": "Video",
+   "kind": {
+    "pt": "VFX",
+    "en": "VFX"
+   },
+   "description": {
+    "pt": "TV de tubo: curvatura, linhas e brilho.",
+    "en": "Tube TV: curvature, scanlines and glow."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "83 KB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.crttv-1.0.0/crt-tv.nwdfx",
+   "mac": "",
+   "image": "video-crt-tv",
+   "comingSoon": false,
+   "name": "CRT TV Antiga",
+   "area": "video",
+   "type": "plugin",
+   "group": "vfx",
+   "file": "crt-tv.nwdfx",
+   "sha256": "513e5db5e1861278f28c979daff4cdce0efc0edb92df35457a01a3fe07e6fc4a"
+  },
+  {
+   "id": "nwd.duotone",
+   "category": "Video",
+   "kind": {
+    "pt": "VFX",
+    "en": "VFX"
+   },
+   "description": {
+    "pt": "Duas cores ou mapa de gradiente.",
+    "en": "Two colours or a gradient map."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "60 KB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.duotone-1.0.0/duotone.nwdfx",
+   "mac": "",
+   "image": "video-duotone",
+   "comingSoon": false,
+   "name": "Duotone & Gradient Map",
+   "area": "video",
+   "type": "plugin",
+   "group": "vfx",
+   "file": "duotone.nwdfx",
+   "sha256": "371126c86892c1035c37a9b3acfca261bb9ab562c0bc9d4e37aedee245882cca"
+  },
+  {
+   "id": "nwd.glitch",
+   "category": "Video",
+   "kind": {
+    "pt": "VFX",
+    "en": "VFX"
+   },
+   "description": {
+    "pt": "Falhas digitais, blocos e cortes de sinal.",
+    "en": "Digital glitches, blocks and signal drop-outs."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "84 KB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.glitch-1.0.0/glitch.nwdfx",
+   "mac": "",
+   "image": "video-glitch",
+   "comingSoon": false,
+   "name": "Glitch Digital",
+   "area": "video",
+   "type": "plugin",
+   "group": "vfx",
+   "file": "glitch.nwdfx",
+   "sha256": "14d69b65025d77267834fad5b98a7fafd3373d4bd15b63836ae840da0a097bd7"
+  },
+  {
+   "id": "nwd.glowpro",
+   "category": "Video",
+   "kind": {
+    "pt": "VFX",
+    "en": "VFX"
+   },
+   "description": {
+    "pt": "Brilho suave em volta das luzes.",
+    "en": "Soft glow around the highlights."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "97 KB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.glowpro-1.0.0/glow-pro.nwdfx",
+   "mac": "",
+   "image": "video-glow-pro",
+   "comingSoon": false,
+   "name": "Glow Pro",
+   "area": "video",
+   "type": "plugin",
+   "group": "vfx",
+   "file": "glow-pro.nwdfx",
+   "sha256": "cfc2b445035c769d8508fbeb5979299a8a88ef0135d2d4d96eafac10f6832c6c"
+  },
+  {
+   "id": "nwd.halftone",
+   "category": "Video",
+   "kind": {
+    "pt": "VFX",
+    "en": "VFX"
+   },
+   "description": {
+    "pt": "Pontos de impressão e cara de quadrinhos.",
+    "en": "Print dots and a comic-book look."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "84 KB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.halftone-1.0.0/halftone.nwdfx",
+   "mac": "",
+   "image": "video-halftone",
+   "comingSoon": false,
+   "name": "Quadrinhos & Halftone",
+   "area": "video",
+   "type": "plugin",
+   "group": "vfx",
+   "file": "halftone.nwdfx",
+   "sha256": "be3e0cd88cece16e3ba73c0f23f51e9eb61fac6307d1ab0a490ed26300e2e3d8"
+  },
+  {
+   "id": "nwd.kaleidoscope",
+   "category": "Video",
+   "kind": {
+    "pt": "VFX",
+    "en": "VFX"
+   },
+   "description": {
+    "pt": "Espelho e caleidoscópio.",
+    "en": "Mirror and kaleidoscope."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "83 KB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.kaleidoscope-1.0.0/kaleidoscope.nwdfx",
+   "mac": "",
+   "image": "video-kaleidoscope",
+   "comingSoon": false,
+   "name": "Espelho & Caleidoscópio",
+   "area": "video",
+   "type": "plugin",
+   "group": "vfx",
+   "file": "kaleidoscope.nwdfx",
+   "sha256": "7ff16f4bdda1af4014a986442d09506ac0fd71c60fd515bea3e1ead84a5602d6"
+  },
+  {
+   "id": "nwd.lightleaks",
+   "category": "Video",
+   "kind": {
+    "pt": "VFX",
+    "en": "VFX"
+   },
+   "description": {
+    "pt": "Vazamentos de luz quentes de filme.",
+    "en": "Warm film light leaks."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "92 KB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.lightleaks-1.0.0/light-leaks.nwdfx",
+   "mac": "",
+   "image": "video-light-leaks",
+   "comingSoon": false,
+   "name": "Light Leaks",
+   "area": "video",
+   "type": "plugin",
+   "group": "vfx",
+   "file": "light-leaks.nwdfx",
+   "sha256": "04b3b2e84fc9228a3da5ff2b6ef5f86f6826bfbcd47fa6b69c9ea5c091f8e880"
+  },
+  {
+   "id": "nwd.nightvision",
+   "category": "Video",
+   "kind": {
+    "pt": "VFX",
+    "en": "VFX"
+   },
+   "description": {
+    "pt": "Visão noturna verde e câmera térmica.",
+    "en": "Green night vision and thermal camera."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "62 KB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.nightvision-1.0.0/night-vision.nwdfx",
+   "mac": "",
+   "image": "video-night-vision",
+   "comingSoon": false,
+   "name": "Visão Noturna & Térmica",
+   "area": "video",
+   "type": "plugin",
+   "group": "vfx",
+   "file": "night-vision.nwdfx",
+   "sha256": "75d3e842786956c3da93b53d857dfa7d2e9df3e5e3edbaa7e06d93b315d3e5cd"
+  },
+  {
+   "id": "nwd.pixelate",
+   "category": "Video",
+   "kind": {
+    "pt": "VFX",
+    "en": "VFX"
+   },
+   "description": {
+    "pt": "Pixel e mosaico.",
+    "en": "Pixel and mosaic."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "72 KB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pixelate-1.0.0/pixelate.nwdfx",
+   "mac": "",
+   "image": "video-pixelate",
+   "comingSoon": false,
+   "name": "Pixel & Mosaico",
+   "area": "video",
+   "type": "plugin",
+   "group": "vfx",
+   "file": "pixelate.nwdfx",
+   "sha256": "f0088a2c389b051653cc3037d33008db0da395dcd866f58c812a7e0694eb5870"
+  },
+  {
+   "id": "nwd.radialblur",
+   "category": "Video",
+   "kind": {
+    "pt": "VFX",
+    "en": "VFX"
+   },
+   "description": {
+    "pt": "Desfoque de zoom e de giro.",
+    "en": "Zoom and spin blur."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "82 KB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.radialblur-1.0.0/radial-blur.nwdfx",
+   "mac": "",
+   "image": "video-radial-blur",
+   "comingSoon": false,
+   "name": "Zoom & Spin Blur",
+   "area": "video",
+   "type": "plugin",
+   "group": "vfx",
+   "file": "radial-blur.nwdfx",
+   "sha256": "33c45126157238f84a8306ea3f48a6be058fafcfde576c7bb4d413e023b5ec96"
+  },
+  {
+   "id": "nwd.rgbsplit",
+   "category": "Video",
+   "kind": {
+    "pt": "VFX",
+    "en": "VFX"
+   },
+   "description": {
+    "pt": "Separa os canais de cor (aberração cromática).",
+    "en": "Splits the colour channels (chromatic aberration)."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "81 KB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.rgbsplit-1.0.0/rgb-split.nwdfx",
+   "mac": "",
+   "image": "video-rgb-split",
+   "comingSoon": false,
+   "name": "RGB Split",
+   "area": "video",
+   "type": "plugin",
+   "group": "vfx",
+   "file": "rgb-split.nwdfx",
+   "sha256": "07a418f34688842807850ef7bb6b9cb3c1ea6d808464bcea222049ba7cacaf0e"
+  },
+  {
+   "id": "nwd.vhs",
+   "category": "Video",
+   "kind": {
+    "pt": "VFX",
+    "en": "VFX"
+   },
+   "description": {
+    "pt": "Fita VHS: cor escorrida, ruído e linhas.",
+    "en": "VHS tape: bleeding colour, noise and lines."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "84 KB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.vhs-1.0.0/vhs.nwdfx",
+   "mac": "",
+   "image": "video-vhs",
+   "comingSoon": false,
+   "name": "VHS Retrô",
+   "area": "video",
+   "type": "plugin",
+   "group": "vfx",
+   "file": "vhs.nwdfx",
+   "sha256": "853061e0d01b5bae433cb2f396c92b986c43f45242d9e066d8809f5b703bba5e"
   }
  ],
  "bundles": [
@@ -1851,6 +2215,13 @@
    "name": {
     "pt": "Movimento & IA",
     "en": "Motion & AI"
+   }
+  },
+  {
+   "id": "vfx",
+   "name": {
+    "pt": "VFX",
+    "en": "VFX"
    }
   }
  ],
