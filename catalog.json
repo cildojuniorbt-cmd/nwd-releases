@@ -292,11 +292,11 @@
     "pt": "Mesa de som ao vivo com os plugins NWD dentro: qualquer interface, canais, inserts, rack, cenas e gravação. Vem de brinde em qualquer bundle.",
     "en": "Live mixing console with the NWD plugins inside: any interface, channels, inserts, rack, scenes and recording. Free with any bundle."
    },
-   "version": "0.1.3",
+   "version": "0.1.4",
    "date": "2026-12-20",
    "size": "43 MB",
    "notes": [],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Mix-Rack-0.1.3/NWD-Mix-Rack-0.1.3-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Mix-Rack-0.1.4/NWD-Mix-Rack-0.1.4-win.zip",
    "mac": "",
    "image": "mixrack",
    "comingSoon": false,
@@ -1460,11 +1460,11 @@
     "pt": "Pré com 4 circuitos (Limpo, Console, Classe A, Válvula), HPF, gate, EQ de 4 bandas, compressor e fader.",
     "en": "Preamp with 4 circuits (Clean, Console, Class A, Tube), HPF, gate, 4-band EQ, compressor and fader."
    },
-   "version": "0.1.3",
+   "version": "0.1.4",
    "date": "2026-12-20",
    "size": "8 MB",
    "notes": [],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-X-Strip-0.1.3/NWD-X-Strip-0.1.3-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-X-Strip-0.1.4/NWD-X-Strip-0.1.4-win.zip",
    "mac": "",
    "image": "xstrip",
    "comingSoon": false
@@ -3415,8 +3415,8 @@
  ],
  "news": [],
  "center": {
-  "version": "0.1.3",
-  "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Center-0.1.3/NWD-Center-Setup-0.1.3.exe",
+  "version": "0.1.4",
+  "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Center-0.1.4/NWD-Center-Setup-0.1.4.exe",
   "mac": "",
   "notes": [
    {
