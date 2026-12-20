@@ -2067,6 +2067,1238 @@
    "group": "vfx",
    "file": "vhs.nwdfx",
    "sha256": "853061e0d01b5bae433cb2f396c92b986c43f45242d9e066d8809f5b703bba5e"
+  },
+  {
+   "id": "nwd.pack.nwd-luts-completo-10-volumes",
+   "category": "Video",
+   "kind": {
+    "pt": "LUTs · 356 itens",
+    "en": "LUTs · 356 items"
+   },
+   "description": {
+    "pt": "356 looks de cor (.cube) (todos os volumes, mais barato que um por um).",
+    "en": "356 colour looks (.cube) (every volume, cheaper than one by one)."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "114.9 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-luts-completo-10-volumes-1.0.0/nwd-luts-completo-10-volumes.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-luts-completo-10-volumes-1.0.0/nwd-luts-completo-10-volumes.nwdpack",
+   "image": "",
+   "comingSoon": false,
+   "name": "NWD LUTs Completo (10 volumes)",
+   "area": "video",
+   "type": "pack",
+   "packType": "luts",
+   "installTo": "LUTs",
+   "items": 356,
+   "file": "nwd-luts-completo-10-volumes.nwdpack",
+   "sha256": "21ca2b8cbe5ce280850c05d36392b81428107e7d56dc72d1d2530b9ee6252990"
+  },
+  {
+   "id": "nwd.pack.nwd-luts-vol-01-cinema",
+   "category": "Video",
+   "kind": {
+    "pt": "LUTs · 36 itens",
+    "en": "LUTs · 36 items"
+   },
+   "description": {
+    "pt": "36 looks de cor (.cube).",
+    "en": "36 colour looks (.cube)."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "13.2 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-luts-vol-01-cinema-1.0.0/nwd-luts-vol-01-cinema.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-luts-vol-01-cinema-1.0.0/nwd-luts-vol-01-cinema.nwdpack",
+   "image": "pack-nwd-luts-vol-01-cinema",
+   "comingSoon": false,
+   "name": "NWD LUTs Vol 01 - Cinema",
+   "area": "video",
+   "type": "pack",
+   "packType": "luts",
+   "installTo": "LUTs",
+   "items": 36,
+   "file": "nwd-luts-vol-01-cinema.nwdpack",
+   "sha256": "2bad5ddde8375add99bb8857aeed316a2189da20d43c8a7517e626093e736545"
+  },
+  {
+   "id": "nwd.pack.nwd-luts-vol-02-pelicula",
+   "category": "Video",
+   "kind": {
+    "pt": "LUTs · 36 itens",
+    "en": "LUTs · 36 items"
+   },
+   "description": {
+    "pt": "36 looks de cor (.cube).",
+    "en": "36 colour looks (.cube)."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "12.9 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-luts-vol-02-pelicula-1.0.0/nwd-luts-vol-02-pelicula.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-luts-vol-02-pelicula-1.0.0/nwd-luts-vol-02-pelicula.nwdpack",
+   "image": "pack-nwd-luts-vol-02-pelicula",
+   "comingSoon": false,
+   "name": "NWD LUTs Vol 02 - Pelicula",
+   "area": "video",
+   "type": "pack",
+   "packType": "luts",
+   "installTo": "LUTs",
+   "items": 36,
+   "file": "nwd-luts-vol-02-pelicula.nwdpack",
+   "sha256": "734c170a1971490681320b0c8d267fb1e39b9b912cfc0cf3309af39225253077"
+  },
+  {
+   "id": "nwd.pack.nwd-luts-vol-03-casamento-e-pele",
+   "category": "Video",
+   "kind": {
+    "pt": "LUTs · 36 itens",
+    "en": "LUTs · 36 items"
+   },
+   "description": {
+    "pt": "36 looks de cor (.cube).",
+    "en": "36 colour looks (.cube)."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "12.2 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-luts-vol-03-casamento-e-pele-1.0.0/nwd-luts-vol-03-casamento-e-pele.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-luts-vol-03-casamento-e-pele-1.0.0/nwd-luts-vol-03-casamento-e-pele.nwdpack",
+   "image": "pack-nwd-luts-vol-03-casamento-e-pele",
+   "comingSoon": false,
+   "name": "NWD LUTs Vol 03 - Casamento e Pele",
+   "area": "video",
+   "type": "pack",
+   "packType": "luts",
+   "installTo": "LUTs",
+   "items": 36,
+   "file": "nwd-luts-vol-03-casamento-e-pele.nwdpack",
+   "sha256": "ae45714b9840ca1f2e0937ea71280c76023118a8b2bcb96f9ec3f1aac3ef9754"
+  },
+  {
+   "id": "nwd.pack.nwd-luts-vol-04-noite-e-neon",
+   "category": "Video",
+   "kind": {
+    "pt": "LUTs · 36 itens",
+    "en": "LUTs · 36 items"
+   },
+   "description": {
+    "pt": "36 looks de cor (.cube).",
+    "en": "36 colour looks (.cube)."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "12.7 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-luts-vol-04-noite-e-neon-1.0.0/nwd-luts-vol-04-noite-e-neon.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-luts-vol-04-noite-e-neon-1.0.0/nwd-luts-vol-04-noite-e-neon.nwdpack",
+   "image": "pack-nwd-luts-vol-04-noite-e-neon",
+   "comingSoon": false,
+   "name": "NWD LUTs Vol 04 - Noite e Neon",
+   "area": "video",
+   "type": "pack",
+   "packType": "luts",
+   "installTo": "LUTs",
+   "items": 36,
+   "file": "nwd-luts-vol-04-noite-e-neon.nwdpack",
+   "sha256": "316e4c62c9a4d17bc3af2418f1489a909dd0511945808b5c136a399683f0a526"
+  },
+  {
+   "id": "nwd.pack.nwd-luts-vol-05-vintage-e-retro",
+   "category": "Video",
+   "kind": {
+    "pt": "LUTs · 36 itens",
+    "en": "LUTs · 36 items"
+   },
+   "description": {
+    "pt": "36 looks de cor (.cube).",
+    "en": "36 colour looks (.cube)."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "13.1 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-luts-vol-05-vintage-e-retro-1.0.0/nwd-luts-vol-05-vintage-e-retro.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-luts-vol-05-vintage-e-retro-1.0.0/nwd-luts-vol-05-vintage-e-retro.nwdpack",
+   "image": "pack-nwd-luts-vol-05-vintage-e-retro",
+   "comingSoon": false,
+   "name": "NWD LUTs Vol 05 - Vintage e Retro",
+   "area": "video",
+   "type": "pack",
+   "packType": "luts",
+   "installTo": "LUTs",
+   "items": 36,
+   "file": "nwd-luts-vol-05-vintage-e-retro.nwdpack",
+   "sha256": "2275115f4133e01cca6b014b67dc68dfd172c5eb2788fccebf5803d5bf026300"
+  },
+  {
+   "id": "nwd.pack.nwd-luts-vol-06-preto-e-branco",
+   "category": "Video",
+   "kind": {
+    "pt": "LUTs · 36 itens",
+    "en": "LUTs · 36 items"
+   },
+   "description": {
+    "pt": "36 looks de cor (.cube).",
+    "en": "36 colour looks (.cube)."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "8.9 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-luts-vol-06-preto-e-branco-1.0.0/nwd-luts-vol-06-preto-e-branco.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-luts-vol-06-preto-e-branco-1.0.0/nwd-luts-vol-06-preto-e-branco.nwdpack",
+   "image": "pack-nwd-luts-vol-06-preto-e-branco",
+   "comingSoon": false,
+   "name": "NWD LUTs Vol 06 - Preto e Branco",
+   "area": "video",
+   "type": "pack",
+   "packType": "luts",
+   "installTo": "LUTs",
+   "items": 36,
+   "file": "nwd-luts-vol-06-preto-e-branco.nwdpack",
+   "sha256": "796c1815d1c1262d21cf44d9052b1bed6586d78a42eb15b034d57e2ea9c96679"
+  },
+  {
+   "id": "nwd.pack.nwd-luts-vol-07-redes-sociais",
+   "category": "Video",
+   "kind": {
+    "pt": "LUTs · 36 itens",
+    "en": "LUTs · 36 items"
+   },
+   "description": {
+    "pt": "36 looks de cor (.cube).",
+    "en": "36 colour looks (.cube)."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "12.8 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-luts-vol-07-redes-sociais-1.0.0/nwd-luts-vol-07-redes-sociais.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-luts-vol-07-redes-sociais-1.0.0/nwd-luts-vol-07-redes-sociais.nwdpack",
+   "image": "pack-nwd-luts-vol-07-redes-sociais",
+   "comingSoon": false,
+   "name": "NWD LUTs Vol 07 - Redes Sociais",
+   "area": "video",
+   "type": "pack",
+   "packType": "luts",
+   "installTo": "LUTs",
+   "items": 36,
+   "file": "nwd-luts-vol-07-redes-sociais.nwdpack",
+   "sha256": "f0339b7c093fa7c71d30a0a1eae526d47df0942a4c64a5fd583cdef3896e7640"
+  },
+  {
+   "id": "nwd.pack.nwd-luts-vol-08-natureza-viagem-e-drone",
+   "category": "Video",
+   "kind": {
+    "pt": "LUTs · 36 itens",
+    "en": "LUTs · 36 items"
+   },
+   "description": {
+    "pt": "36 looks de cor (.cube).",
+    "en": "36 colour looks (.cube)."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "12.5 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-luts-vol-08-natureza-viagem-e-drone-1.0.0/nwd-luts-vol-08-natureza-viagem-e-drone.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-luts-vol-08-natureza-viagem-e-drone-1.0.0/nwd-luts-vol-08-natureza-viagem-e-drone.nwdpack",
+   "image": "pack-nwd-luts-vol-08-natureza-viagem-e-drone",
+   "comingSoon": false,
+   "name": "NWD LUTs Vol 08 - Natureza Viagem e Drone",
+   "area": "video",
+   "type": "pack",
+   "packType": "luts",
+   "installTo": "LUTs",
+   "items": 36,
+   "file": "nwd-luts-vol-08-natureza-viagem-e-drone.nwdpack",
+   "sha256": "e04660b5005fd59eedee6f619f9374255dd341de1fbeb496e5a8aefd79121a9e"
+  },
+  {
+   "id": "nwd.pack.nwd-luts-vol-09-comercial-e-publicidade",
+   "category": "Video",
+   "kind": {
+    "pt": "LUTs · 36 itens",
+    "en": "LUTs · 36 items"
+   },
+   "description": {
+    "pt": "36 looks de cor (.cube).",
+    "en": "36 colour looks (.cube)."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "12.4 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-luts-vol-09-comercial-e-publicidade-1.0.0/nwd-luts-vol-09-comercial-e-publicidade.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-luts-vol-09-comercial-e-publicidade-1.0.0/nwd-luts-vol-09-comercial-e-publicidade.nwdpack",
+   "image": "pack-nwd-luts-vol-09-comercial-e-publicidade",
+   "comingSoon": false,
+   "name": "NWD LUTs Vol 09 - Comercial e Publicidade",
+   "area": "video",
+   "type": "pack",
+   "packType": "luts",
+   "installTo": "LUTs",
+   "items": 36,
+   "file": "nwd-luts-vol-09-comercial-e-publicidade.nwdpack",
+   "sha256": "6409f0f42b70a4ac98cacc3b64eba1c3330fdd6edd2d68db260c99b55043e972"
+  },
+  {
+   "id": "nwd.pack.nwd-luts-vol-10-correcao-rapida",
+   "category": "Video",
+   "kind": {
+    "pt": "LUTs · 32 itens",
+    "en": "LUTs · 32 items"
+   },
+   "description": {
+    "pt": "32 looks de cor (.cube).",
+    "en": "32 colour looks (.cube)."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "5.6 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-luts-vol-10-correcao-rapida-1.0.0/nwd-luts-vol-10-correcao-rapida.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-luts-vol-10-correcao-rapida-1.0.0/nwd-luts-vol-10-correcao-rapida.nwdpack",
+   "image": "pack-nwd-luts-vol-10-correcao-rapida",
+   "comingSoon": false,
+   "name": "NWD LUTs Vol 10 - Correcao Rapida",
+   "area": "video",
+   "type": "pack",
+   "packType": "luts",
+   "installTo": "LUTs",
+   "items": 32,
+   "file": "nwd-luts-vol-10-correcao-rapida.nwdpack",
+   "sha256": "3d2167424bdcc8aac60f3c61b41a7f545c093ee2342e6a4298487f81ae4443cb"
+  },
+  {
+   "id": "nwd.pack.nwd-motions-completo-7-volumes",
+   "category": "Video",
+   "kind": {
+    "pt": "Motions · 400 itens",
+    "en": "Motions · 400 items"
+   },
+   "description": {
+    "pt": "400 motion graphics (todos os volumes, mais barato que um por um).",
+    "en": "400 motion graphics (every volume, cheaper than one by one)."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.2 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-motions-completo-7-volumes-1.0.0/nwd-motions-completo-7-volumes.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-motions-completo-7-volumes-1.0.0/nwd-motions-completo-7-volumes.nwdpack",
+   "image": "",
+   "comingSoon": false,
+   "name": "NWD Motions Completo (7 volumes)",
+   "area": "video",
+   "type": "pack",
+   "packType": "motions",
+   "installTo": "Motions",
+   "items": 400,
+   "file": "nwd-motions-completo-7-volumes.nwdpack",
+   "sha256": "243dc3be3a4e8e3f302b68b759d230ee60772ea30964029aaa4bebfcb31c2e59"
+  },
+  {
+   "id": "nwd.pack.nwd-motions-vol-01-lower-thirds",
+   "category": "Video",
+   "kind": {
+    "pt": "Motions · 60 itens",
+    "en": "Motions · 60 items"
+   },
+   "description": {
+    "pt": "60 motion graphics.",
+    "en": "60 motion graphics."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.1 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-motions-vol-01-lower-thirds-1.0.0/nwd-motions-vol-01-lower-thirds.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-motions-vol-01-lower-thirds-1.0.0/nwd-motions-vol-01-lower-thirds.nwdpack",
+   "image": "pack-nwd-motions-vol-01-lower-thirds",
+   "comingSoon": false,
+   "name": "NWD Motions Vol 01 - Lower Thirds",
+   "area": "video",
+   "type": "pack",
+   "packType": "motions",
+   "installTo": "Motions",
+   "items": 60,
+   "file": "nwd-motions-vol-01-lower-thirds.nwdpack",
+   "sha256": "74d7a83f32c617eb7ce8aed4ccea043670c8bfb50e27469b1e95fd0ffd1331fe"
+  },
+  {
+   "id": "nwd.pack.nwd-motions-vol-02-redes-sociais",
+   "category": "Video",
+   "kind": {
+    "pt": "Motions · 70 itens",
+    "en": "Motions · 70 items"
+   },
+   "description": {
+    "pt": "70 motion graphics.",
+    "en": "70 motion graphics."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.1 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-motions-vol-02-redes-sociais-1.0.0/nwd-motions-vol-02-redes-sociais.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-motions-vol-02-redes-sociais-1.0.0/nwd-motions-vol-02-redes-sociais.nwdpack",
+   "image": "pack-nwd-motions-vol-02-redes-sociais",
+   "comingSoon": false,
+   "name": "NWD Motions Vol 02 - Redes Sociais",
+   "area": "video",
+   "type": "pack",
+   "packType": "motions",
+   "installTo": "Motions",
+   "items": 70,
+   "file": "nwd-motions-vol-02-redes-sociais.nwdpack",
+   "sha256": "f8f7a2486b7d913fe42d8a5e758476ea7f57e12fbb15adda673905d7e9b9f1b3"
+  },
+  {
+   "id": "nwd.pack.nwd-motions-vol-03-promocao-e-vendas",
+   "category": "Video",
+   "kind": {
+    "pt": "Motions · 50 itens",
+    "en": "Motions · 50 items"
+   },
+   "description": {
+    "pt": "50 motion graphics.",
+    "en": "50 motion graphics."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.1 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-motions-vol-03-promocao-e-vendas-1.0.0/nwd-motions-vol-03-promocao-e-vendas.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-motions-vol-03-promocao-e-vendas-1.0.0/nwd-motions-vol-03-promocao-e-vendas.nwdpack",
+   "image": "pack-nwd-motions-vol-03-promocao-e-vendas",
+   "comingSoon": false,
+   "name": "NWD Motions Vol 03 - Promocao e Vendas",
+   "area": "video",
+   "type": "pack",
+   "packType": "motions",
+   "installTo": "Motions",
+   "items": 50,
+   "file": "nwd-motions-vol-03-promocao-e-vendas.nwdpack",
+   "sha256": "0f1db727484cfbee645fc1c71077934c70a58a96f4423779a9b46cf9c4b6bfc4"
+  },
+  {
+   "id": "nwd.pack.nwd-motions-vol-04-destaques-e-setas",
+   "category": "Video",
+   "kind": {
+    "pt": "Motions · 60 itens",
+    "en": "Motions · 60 items"
+   },
+   "description": {
+    "pt": "60 motion graphics.",
+    "en": "60 motion graphics."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.1 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-motions-vol-04-destaques-e-setas-1.0.0/nwd-motions-vol-04-destaques-e-setas.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-motions-vol-04-destaques-e-setas-1.0.0/nwd-motions-vol-04-destaques-e-setas.nwdpack",
+   "image": "pack-nwd-motions-vol-04-destaques-e-setas",
+   "comingSoon": false,
+   "name": "NWD Motions Vol 04 - Destaques e Setas",
+   "area": "video",
+   "type": "pack",
+   "packType": "motions",
+   "installTo": "Motions",
+   "items": 60,
+   "file": "nwd-motions-vol-04-destaques-e-setas.nwdpack",
+   "sha256": "54f40a2ca64bcb28d384bbbb11b9b6dccda93501301d7b6a7fcd4ac7be34b143"
+  },
+  {
+   "id": "nwd.pack.nwd-motions-vol-05-transicoes",
+   "category": "Video",
+   "kind": {
+    "pt": "Motions · 50 itens",
+    "en": "Motions · 50 items"
+   },
+   "description": {
+    "pt": "50 motion graphics.",
+    "en": "50 motion graphics."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.1 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-motions-vol-05-transicoes-1.0.0/nwd-motions-vol-05-transicoes.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-motions-vol-05-transicoes-1.0.0/nwd-motions-vol-05-transicoes.nwdpack",
+   "image": "pack-nwd-motions-vol-05-transicoes",
+   "comingSoon": false,
+   "name": "NWD Motions Vol 05 - Transicoes",
+   "area": "video",
+   "type": "pack",
+   "packType": "motions",
+   "installTo": "Motions",
+   "items": 50,
+   "file": "nwd-motions-vol-05-transicoes.nwdpack",
+   "sha256": "79386e180765ad2c7fe2da885e02bb955c8034c2abda563676f8a12ad8664488"
+  },
+  {
+   "id": "nwd.pack.nwd-motions-vol-06-titulos-animados",
+   "category": "Video",
+   "kind": {
+    "pt": "Motions · 50 itens",
+    "en": "Motions · 50 items"
+   },
+   "description": {
+    "pt": "50 motion graphics.",
+    "en": "50 motion graphics."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.1 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-motions-vol-06-titulos-animados-1.0.0/nwd-motions-vol-06-titulos-animados.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-motions-vol-06-titulos-animados-1.0.0/nwd-motions-vol-06-titulos-animados.nwdpack",
+   "image": "pack-nwd-motions-vol-06-titulos-animados",
+   "comingSoon": false,
+   "name": "NWD Motions Vol 06 - Titulos Animados",
+   "area": "video",
+   "type": "pack",
+   "packType": "motions",
+   "installTo": "Motions",
+   "items": 50,
+   "file": "nwd-motions-vol-06-titulos-animados.nwdpack",
+   "sha256": "54f5fcf134264660643613603676667fb3c1eb5e0bdacd79e959adb3831294f6"
+  },
+  {
+   "id": "nwd.pack.nwd-motions-vol-07-molduras-e-informacao",
+   "category": "Video",
+   "kind": {
+    "pt": "Motions · 60 itens",
+    "en": "Motions · 60 items"
+   },
+   "description": {
+    "pt": "60 motion graphics.",
+    "en": "60 motion graphics."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.1 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-motions-vol-07-molduras-e-informacao-1.0.0/nwd-motions-vol-07-molduras-e-informacao.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-motions-vol-07-molduras-e-informacao-1.0.0/nwd-motions-vol-07-molduras-e-informacao.nwdpack",
+   "image": "pack-nwd-motions-vol-07-molduras-e-informacao",
+   "comingSoon": false,
+   "name": "NWD Motions Vol 07 - Molduras e Informacao",
+   "area": "video",
+   "type": "pack",
+   "packType": "motions",
+   "installTo": "Motions",
+   "items": 60,
+   "file": "nwd-motions-vol-07-molduras-e-informacao.nwdpack",
+   "sha256": "73496c228a8b4ca6a1cf5d75811e080ec3272ae48fb6545aad064c8c5620f738"
+  },
+  {
+   "id": "nwd.pack.nwd-sfx-pro-brilho-e-magia",
+   "category": "Video",
+   "kind": {
+    "pt": "Sons · 12 itens",
+    "en": "Sounds · 12 items"
+   },
+   "description": {
+    "pt": "12 efeitos sonoros.",
+    "en": "12 sound effects."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "1.0 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-sfx-pro-brilho-e-magia-1.0.0/nwd-sfx-pro-brilho-e-magia.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-sfx-pro-brilho-e-magia-1.0.0/nwd-sfx-pro-brilho-e-magia.nwdpack",
+   "image": "",
+   "comingSoon": false,
+   "name": "NWD SFX Pro - Brilho e Magia",
+   "area": "video",
+   "type": "pack",
+   "packType": "sounds",
+   "installTo": "Sons",
+   "items": 12,
+   "file": "nwd-sfx-pro-brilho-e-magia.nwdpack",
+   "sha256": "579874997ac0ed2c69024183beb42acf6d52672ec6df9d9b1496f9f31b6e6edc"
+  },
+  {
+   "id": "nwd.pack.nwd-sfx-pro-completo-10-categorias",
+   "category": "Video",
+   "kind": {
+    "pt": "Sons · 144 itens",
+    "en": "Sounds · 144 items"
+   },
+   "description": {
+    "pt": "144 efeitos sonoros (todos os volumes, mais barato que um por um).",
+    "en": "144 sound effects (every volume, cheaper than one by one)."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "13.1 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-sfx-pro-completo-10-categorias-1.0.0/nwd-sfx-pro-completo-10-categorias.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-sfx-pro-completo-10-categorias-1.0.0/nwd-sfx-pro-completo-10-categorias.nwdpack",
+   "image": "",
+   "comingSoon": false,
+   "name": "NWD SFX Pro Completo (10 categorias)",
+   "area": "video",
+   "type": "pack",
+   "packType": "sounds",
+   "installTo": "Sons",
+   "items": 144,
+   "file": "nwd-sfx-pro-completo-10-categorias.nwdpack",
+   "sha256": "33c79c211883d3c73d798ee4cfe0eced595a4917dbcafce170003eec3c682c42"
+  },
+  {
+   "id": "nwd.pack.nwd-sfx-pro-dinheiro-e-vendas",
+   "category": "Video",
+   "kind": {
+    "pt": "Sons · 10 itens",
+    "en": "Sounds · 10 items"
+   },
+   "description": {
+    "pt": "10 efeitos sonoros.",
+    "en": "10 sound effects."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.6 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-sfx-pro-dinheiro-e-vendas-1.0.0/nwd-sfx-pro-dinheiro-e-vendas.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-sfx-pro-dinheiro-e-vendas-1.0.0/nwd-sfx-pro-dinheiro-e-vendas.nwdpack",
+   "image": "",
+   "comingSoon": false,
+   "name": "NWD SFX Pro - Dinheiro e Vendas",
+   "area": "video",
+   "type": "pack",
+   "packType": "sounds",
+   "installTo": "Sons",
+   "items": 10,
+   "file": "nwd-sfx-pro-dinheiro-e-vendas.nwdpack",
+   "sha256": "241c801f17186cbdcd8fada3cf924599d51735815dbd0ecded47c501b4a3ba9a"
+  },
+  {
+   "id": "nwd.pack.nwd-sfx-pro-glitch-e-eletronico",
+   "category": "Video",
+   "kind": {
+    "pt": "Sons · 14 itens",
+    "en": "Sounds · 14 items"
+   },
+   "description": {
+    "pt": "14 efeitos sonoros.",
+    "en": "14 sound effects."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.5 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-sfx-pro-glitch-e-eletronico-1.0.0/nwd-sfx-pro-glitch-e-eletronico.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-sfx-pro-glitch-e-eletronico-1.0.0/nwd-sfx-pro-glitch-e-eletronico.nwdpack",
+   "image": "",
+   "comingSoon": false,
+   "name": "NWD SFX Pro - Glitch e Eletronico",
+   "area": "video",
+   "type": "pack",
+   "packType": "sounds",
+   "installTo": "Sons",
+   "items": 14,
+   "file": "nwd-sfx-pro-glitch-e-eletronico.nwdpack",
+   "sha256": "86a9be4f9195c53e7b7e9e606b79e7cb26d9a498dc1ee7523e81bdaa90d9b170"
+  },
+  {
+   "id": "nwd.pack.nwd-sfx-pro-impactos-e-booms",
+   "category": "Video",
+   "kind": {
+    "pt": "Sons · 16 itens",
+    "en": "Sounds · 16 items"
+   },
+   "description": {
+    "pt": "16 efeitos sonoros.",
+    "en": "16 sound effects."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "1.6 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-sfx-pro-impactos-e-booms-1.0.0/nwd-sfx-pro-impactos-e-booms.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-sfx-pro-impactos-e-booms-1.0.0/nwd-sfx-pro-impactos-e-booms.nwdpack",
+   "image": "",
+   "comingSoon": false,
+   "name": "NWD SFX Pro - Impactos e Booms",
+   "area": "video",
+   "type": "pack",
+   "packType": "sounds",
+   "installTo": "Sons",
+   "items": 16,
+   "file": "nwd-sfx-pro-impactos-e-booms.nwdpack",
+   "sha256": "e560b9550c83b9c25894cea14093eb7969edf9b4f41f8c780eea33bb2f048c97"
+  },
+  {
+   "id": "nwd.pack.nwd-sfx-pro-interface-e-notificacoes",
+   "category": "Video",
+   "kind": {
+    "pt": "Sons · 20 itens",
+    "en": "Sounds · 20 items"
+   },
+   "description": {
+    "pt": "20 efeitos sonoros.",
+    "en": "20 sound effects."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.3 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-sfx-pro-interface-e-notificacoes-1.0.0/nwd-sfx-pro-interface-e-notificacoes.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-sfx-pro-interface-e-notificacoes-1.0.0/nwd-sfx-pro-interface-e-notificacoes.nwdpack",
+   "image": "",
+   "comingSoon": false,
+   "name": "NWD SFX Pro - Interface e Notificacoes",
+   "area": "video",
+   "type": "pack",
+   "packType": "sounds",
+   "installTo": "Sons",
+   "items": 20,
+   "file": "nwd-sfx-pro-interface-e-notificacoes.nwdpack",
+   "sha256": "df91c5c9cac1873e3183d095a925c315ddec61c9da453b093a3832a71ff54d9a"
+  },
+  {
+   "id": "nwd.pack.nwd-sfx-pro-pop-e-cartoon",
+   "category": "Video",
+   "kind": {
+    "pt": "Sons · 16 itens",
+    "en": "Sounds · 16 items"
+   },
+   "description": {
+    "pt": "16 efeitos sonoros.",
+    "en": "16 sound effects."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.3 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-sfx-pro-pop-e-cartoon-1.0.0/nwd-sfx-pro-pop-e-cartoon.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-sfx-pro-pop-e-cartoon-1.0.0/nwd-sfx-pro-pop-e-cartoon.nwdpack",
+   "image": "",
+   "comingSoon": false,
+   "name": "NWD SFX Pro - Pop e Cartoon",
+   "area": "video",
+   "type": "pack",
+   "packType": "sounds",
+   "installTo": "Sons",
+   "items": 16,
+   "file": "nwd-sfx-pro-pop-e-cartoon.nwdpack",
+   "sha256": "8ba6f42aad0033c178caa05f30dab047934a837e0dcbd0294f1c67bef2b033b3"
+  },
+  {
+   "id": "nwd.pack.nwd-sfx-pro-risers-e-downlifters",
+   "category": "Video",
+   "kind": {
+    "pt": "Sons · 14 itens",
+    "en": "Sounds · 14 items"
+   },
+   "description": {
+    "pt": "14 efeitos sonoros.",
+    "en": "14 sound effects."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "4.6 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-sfx-pro-risers-e-downlifters-1.0.0/nwd-sfx-pro-risers-e-downlifters.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-sfx-pro-risers-e-downlifters-1.0.0/nwd-sfx-pro-risers-e-downlifters.nwdpack",
+   "image": "",
+   "comingSoon": false,
+   "name": "NWD SFX Pro - Risers e Downlifters",
+   "area": "video",
+   "type": "pack",
+   "packType": "sounds",
+   "installTo": "Sons",
+   "items": 14,
+   "file": "nwd-sfx-pro-risers-e-downlifters.nwdpack",
+   "sha256": "3e5708b6d7ca37ecd5042e0e521b1d6cea78d2184a0f97031e68b4efd04fb2af"
+  },
+  {
+   "id": "nwd.pack.nwd-sfx-pro-stingers-e-drops",
+   "category": "Video",
+   "kind": {
+    "pt": "Sons · 12 itens",
+    "en": "Sounds · 12 items"
+   },
+   "description": {
+    "pt": "12 efeitos sonoros.",
+    "en": "12 sound effects."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "2.3 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-sfx-pro-stingers-e-drops-1.0.0/nwd-sfx-pro-stingers-e-drops.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-sfx-pro-stingers-e-drops-1.0.0/nwd-sfx-pro-stingers-e-drops.nwdpack",
+   "image": "",
+   "comingSoon": false,
+   "name": "NWD SFX Pro - Stingers e Drops",
+   "area": "video",
+   "type": "pack",
+   "packType": "sounds",
+   "installTo": "Sons",
+   "items": 12,
+   "file": "nwd-sfx-pro-stingers-e-drops.nwdpack",
+   "sha256": "1bc472bccd3c0995b06c34730430dea7a6932f9925850b071f321ff41a754ae3"
+  },
+  {
+   "id": "nwd.pack.nwd-sfx-pro-texto-e-digitacao",
+   "category": "Video",
+   "kind": {
+    "pt": "Sons · 10 itens",
+    "en": "Sounds · 10 items"
+   },
+   "description": {
+    "pt": "10 efeitos sonoros.",
+    "en": "10 sound effects."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.2 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-sfx-pro-texto-e-digitacao-1.0.0/nwd-sfx-pro-texto-e-digitacao.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-sfx-pro-texto-e-digitacao-1.0.0/nwd-sfx-pro-texto-e-digitacao.nwdpack",
+   "image": "",
+   "comingSoon": false,
+   "name": "NWD SFX Pro - Texto e Digitacao",
+   "area": "video",
+   "type": "pack",
+   "packType": "sounds",
+   "installTo": "Sons",
+   "items": 10,
+   "file": "nwd-sfx-pro-texto-e-digitacao.nwdpack",
+   "sha256": "26adbf03799ea5f0faa48f57d614d3de68da67040b8ca6b424971fb05606182a"
+  },
+  {
+   "id": "nwd.pack.nwd-sfx-pro-whoosh-e-swish",
+   "category": "Video",
+   "kind": {
+    "pt": "Sons · 20 itens",
+    "en": "Sounds · 20 items"
+   },
+   "description": {
+    "pt": "20 efeitos sonoros.",
+    "en": "20 sound effects."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "1.8 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-sfx-pro-whoosh-e-swish-1.0.0/nwd-sfx-pro-whoosh-e-swish.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-sfx-pro-whoosh-e-swish-1.0.0/nwd-sfx-pro-whoosh-e-swish.nwdpack",
+   "image": "",
+   "comingSoon": false,
+   "name": "NWD SFX Pro - Whoosh e Swish",
+   "area": "video",
+   "type": "pack",
+   "packType": "sounds",
+   "installTo": "Sons",
+   "items": 20,
+   "file": "nwd-sfx-pro-whoosh-e-swish.nwdpack",
+   "sha256": "b9624effc4740e768facc3acb219050dc46ab254a3eb4510cccdd7f90ab6bf8a"
+  },
+  {
+   "id": "nwd.pack.nwd-titulos-completo-12-volumes",
+   "category": "Video",
+   "kind": {
+    "pt": "Títulos · 620 itens",
+    "en": "Titles · 620 items"
+   },
+   "description": {
+    "pt": "620 títulos prontos (todos os volumes, mais barato que um por um).",
+    "en": "620 ready-made titles (every volume, cheaper than one by one)."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.4 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-completo-12-volumes-1.0.0/nwd-titulos-completo-12-volumes.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-completo-12-volumes-1.0.0/nwd-titulos-completo-12-volumes.nwdpack",
+   "image": "",
+   "comingSoon": false,
+   "name": "NWD Títulos Completo (12 volumes)",
+   "area": "video",
+   "type": "pack",
+   "packType": "titles",
+   "installTo": "Títulos",
+   "items": 620,
+   "file": "nwd-titulos-completo-12-volumes.nwdpack",
+   "sha256": "ebb2be2ff2350edec769a33cac930e22e8b1070726e06006db280638b2bca7e4"
+  },
+  {
+   "id": "nwd.pack.nwd-titulos-vol-01-neon-e-brilho",
+   "category": "Video",
+   "kind": {
+    "pt": "Títulos · 60 itens",
+    "en": "Titles · 60 items"
+   },
+   "description": {
+    "pt": "60 títulos prontos.",
+    "en": "60 ready-made titles."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.2 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-vol-01-neon-e-brilho-1.0.0/nwd-titulos-vol-01-neon-e-brilho.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-vol-01-neon-e-brilho-1.0.0/nwd-titulos-vol-01-neon-e-brilho.nwdpack",
+   "image": "pack-nwd-titulos-vol-01-neon-e-brilho",
+   "comingSoon": false,
+   "name": "NWD Títulos Vol 01 - Neon e Brilho",
+   "area": "video",
+   "type": "pack",
+   "packType": "titles",
+   "installTo": "Títulos",
+   "items": 60,
+   "file": "nwd-titulos-vol-01-neon-e-brilho.nwdpack",
+   "sha256": "396f9b0fdf13d1383520b3782d60affdbf466b525dca2c8f41a07129cc8acbb6"
+  },
+  {
+   "id": "nwd.pack.nwd-titulos-vol-02-cinema-e-trailer",
+   "category": "Video",
+   "kind": {
+    "pt": "Títulos · 60 itens",
+    "en": "Titles · 60 items"
+   },
+   "description": {
+    "pt": "60 títulos prontos.",
+    "en": "60 ready-made titles."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.2 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-vol-02-cinema-e-trailer-1.0.0/nwd-titulos-vol-02-cinema-e-trailer.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-vol-02-cinema-e-trailer-1.0.0/nwd-titulos-vol-02-cinema-e-trailer.nwdpack",
+   "image": "pack-nwd-titulos-vol-02-cinema-e-trailer",
+   "comingSoon": false,
+   "name": "NWD Títulos Vol 02 - Cinema e Trailer",
+   "area": "video",
+   "type": "pack",
+   "packType": "titles",
+   "installTo": "Títulos",
+   "items": 60,
+   "file": "nwd-titulos-vol-02-cinema-e-trailer.nwdpack",
+   "sha256": "881851006e4cc939f7e664b9bbe3106a11c82c20d0fe6f478dfc6ed775ee8d8f"
+  },
+  {
+   "id": "nwd.pack.nwd-titulos-vol-03-promocao-e-varejo",
+   "category": "Video",
+   "kind": {
+    "pt": "Títulos · 50 itens",
+    "en": "Titles · 50 items"
+   },
+   "description": {
+    "pt": "50 títulos prontos.",
+    "en": "50 ready-made titles."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.2 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-vol-03-promocao-e-varejo-1.0.0/nwd-titulos-vol-03-promocao-e-varejo.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-vol-03-promocao-e-varejo-1.0.0/nwd-titulos-vol-03-promocao-e-varejo.nwdpack",
+   "image": "pack-nwd-titulos-vol-03-promocao-e-varejo",
+   "comingSoon": false,
+   "name": "NWD Títulos Vol 03 - Promocao e Varejo",
+   "area": "video",
+   "type": "pack",
+   "packType": "titles",
+   "installTo": "Títulos",
+   "items": 50,
+   "file": "nwd-titulos-vol-03-promocao-e-varejo.nwdpack",
+   "sha256": "de20d0712c151861c96cf622f3e056450bee73b3af265f811053b178e6ba4d2e"
+  },
+  {
+   "id": "nwd.pack.nwd-titulos-vol-04-lower-thirds-e-legendas",
+   "category": "Video",
+   "kind": {
+    "pt": "Títulos · 56 itens",
+    "en": "Titles · 56 items"
+   },
+   "description": {
+    "pt": "56 títulos prontos.",
+    "en": "56 ready-made titles."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.2 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-vol-04-lower-thirds-e-legendas-1.0.0/nwd-titulos-vol-04-lower-thirds-e-legendas.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-vol-04-lower-thirds-e-legendas-1.0.0/nwd-titulos-vol-04-lower-thirds-e-legendas.nwdpack",
+   "image": "pack-nwd-titulos-vol-04-lower-thirds-e-legendas",
+   "comingSoon": false,
+   "name": "NWD Títulos Vol 04 - Lower Thirds e Legendas",
+   "area": "video",
+   "type": "pack",
+   "packType": "titles",
+   "installTo": "Títulos",
+   "items": 56,
+   "file": "nwd-titulos-vol-04-lower-thirds-e-legendas.nwdpack",
+   "sha256": "a93dffbf18b81ca0383134bb192831a7f62741f63fa6d199a76d1e4f9ea684c6"
+  },
+  {
+   "id": "nwd.pack.nwd-titulos-vol-05-esporte-e-energia",
+   "category": "Video",
+   "kind": {
+    "pt": "Títulos · 56 itens",
+    "en": "Titles · 56 items"
+   },
+   "description": {
+    "pt": "56 títulos prontos.",
+    "en": "56 ready-made titles."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.2 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-vol-05-esporte-e-energia-1.0.0/nwd-titulos-vol-05-esporte-e-energia.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-vol-05-esporte-e-energia-1.0.0/nwd-titulos-vol-05-esporte-e-energia.nwdpack",
+   "image": "pack-nwd-titulos-vol-05-esporte-e-energia",
+   "comingSoon": false,
+   "name": "NWD Títulos Vol 05 - Esporte e Energia",
+   "area": "video",
+   "type": "pack",
+   "packType": "titles",
+   "installTo": "Títulos",
+   "items": 56,
+   "file": "nwd-titulos-vol-05-esporte-e-energia.nwdpack",
+   "sha256": "5c5f22a087da309abc2f79b51d06374fdd42d2613ee61aba43c8dd921e17cf21"
+  },
+  {
+   "id": "nwd.pack.nwd-titulos-vol-06-luxo-e-elegancia",
+   "category": "Video",
+   "kind": {
+    "pt": "Títulos · 50 itens",
+    "en": "Titles · 50 items"
+   },
+   "description": {
+    "pt": "50 títulos prontos.",
+    "en": "50 ready-made titles."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.2 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-vol-06-luxo-e-elegancia-1.0.0/nwd-titulos-vol-06-luxo-e-elegancia.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-vol-06-luxo-e-elegancia-1.0.0/nwd-titulos-vol-06-luxo-e-elegancia.nwdpack",
+   "image": "pack-nwd-titulos-vol-06-luxo-e-elegancia",
+   "comingSoon": false,
+   "name": "NWD Títulos Vol 06 - Luxo e Elegancia",
+   "area": "video",
+   "type": "pack",
+   "packType": "titles",
+   "installTo": "Títulos",
+   "items": 50,
+   "file": "nwd-titulos-vol-06-luxo-e-elegancia.nwdpack",
+   "sha256": "44d967e3b184e497585b8e4547684965bd5ac5b5719f7b4514ff0b9198b2e552"
+  },
+  {
+   "id": "nwd.pack.nwd-titulos-vol-07-redes-sociais-e-youtube",
+   "category": "Video",
+   "kind": {
+    "pt": "Títulos · 56 itens",
+    "en": "Titles · 56 items"
+   },
+   "description": {
+    "pt": "56 títulos prontos.",
+    "en": "56 ready-made titles."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.2 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-vol-07-redes-sociais-e-youtube-1.0.0/nwd-titulos-vol-07-redes-sociais-e-youtube.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-vol-07-redes-sociais-e-youtube-1.0.0/nwd-titulos-vol-07-redes-sociais-e-youtube.nwdpack",
+   "image": "pack-nwd-titulos-vol-07-redes-sociais-e-youtube",
+   "comingSoon": false,
+   "name": "NWD Títulos Vol 07 - Redes Sociais e YouTube",
+   "area": "video",
+   "type": "pack",
+   "packType": "titles",
+   "installTo": "Títulos",
+   "items": 56,
+   "file": "nwd-titulos-vol-07-redes-sociais-e-youtube.nwdpack",
+   "sha256": "58c92dc082110a756add894370f8bfcff3782dc084d423831f64e9894dd65cf1"
+  },
+  {
+   "id": "nwd.pack.nwd-titulos-vol-08-retro-e-games",
+   "category": "Video",
+   "kind": {
+    "pt": "Títulos · 48 itens",
+    "en": "Titles · 48 items"
+   },
+   "description": {
+    "pt": "48 títulos prontos.",
+    "en": "48 ready-made titles."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.1 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-vol-08-retro-e-games-1.0.0/nwd-titulos-vol-08-retro-e-games.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-vol-08-retro-e-games-1.0.0/nwd-titulos-vol-08-retro-e-games.nwdpack",
+   "image": "pack-nwd-titulos-vol-08-retro-e-games",
+   "comingSoon": false,
+   "name": "NWD Títulos Vol 08 - Retro e Games",
+   "area": "video",
+   "type": "pack",
+   "packType": "titles",
+   "installTo": "Títulos",
+   "items": 48,
+   "file": "nwd-titulos-vol-08-retro-e-games.nwdpack",
+   "sha256": "98b1b2d5d4df3a719f64b7997e18ee2c20c9ddcbbd192f8f655d206af325aa22"
+  },
+  {
+   "id": "nwd.pack.nwd-titulos-vol-09-casamento-e-eventos",
+   "category": "Video",
+   "kind": {
+    "pt": "Títulos · 48 itens",
+    "en": "Titles · 48 items"
+   },
+   "description": {
+    "pt": "48 títulos prontos.",
+    "en": "48 ready-made titles."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.2 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-vol-09-casamento-e-eventos-1.0.0/nwd-titulos-vol-09-casamento-e-eventos.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-vol-09-casamento-e-eventos-1.0.0/nwd-titulos-vol-09-casamento-e-eventos.nwdpack",
+   "image": "pack-nwd-titulos-vol-09-casamento-e-eventos",
+   "comingSoon": false,
+   "name": "NWD Títulos Vol 09 - Casamento e Eventos",
+   "area": "video",
+   "type": "pack",
+   "packType": "titles",
+   "installTo": "Títulos",
+   "items": 48,
+   "file": "nwd-titulos-vol-09-casamento-e-eventos.nwdpack",
+   "sha256": "6c0f7783aa475fafde5e27fc9cede54eb7dd7d4299159ae466725676bdabbcbb"
+  },
+  {
+   "id": "nwd.pack.nwd-titulos-vol-10-infantil-e-divertido",
+   "category": "Video",
+   "kind": {
+    "pt": "Títulos · 40 itens",
+    "en": "Titles · 40 items"
+   },
+   "description": {
+    "pt": "40 títulos prontos.",
+    "en": "40 ready-made titles."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.1 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-vol-10-infantil-e-divertido-1.0.0/nwd-titulos-vol-10-infantil-e-divertido.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-vol-10-infantil-e-divertido-1.0.0/nwd-titulos-vol-10-infantil-e-divertido.nwdpack",
+   "image": "pack-nwd-titulos-vol-10-infantil-e-divertido",
+   "comingSoon": false,
+   "name": "NWD Títulos Vol 10 - Infantil e Divertido",
+   "area": "video",
+   "type": "pack",
+   "packType": "titles",
+   "installTo": "Títulos",
+   "items": 40,
+   "file": "nwd-titulos-vol-10-infantil-e-divertido.nwdpack",
+   "sha256": "9bf3bc7b08b124264073bf695af83f0ad7f56c624e3dd436a5225b579bb7f3fa"
+  },
+  {
+   "id": "nwd.pack.nwd-titulos-vol-11-tecnologia-e-corporativo",
+   "category": "Video",
+   "kind": {
+    "pt": "Títulos · 48 itens",
+    "en": "Titles · 48 items"
+   },
+   "description": {
+    "pt": "48 títulos prontos.",
+    "en": "48 ready-made titles."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.2 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-vol-11-tecnologia-e-corporativo-1.0.0/nwd-titulos-vol-11-tecnologia-e-corporativo.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-vol-11-tecnologia-e-corporativo-1.0.0/nwd-titulos-vol-11-tecnologia-e-corporativo.nwdpack",
+   "image": "pack-nwd-titulos-vol-11-tecnologia-e-corporativo",
+   "comingSoon": false,
+   "name": "NWD Títulos Vol 11 - Tecnologia e Corporativo",
+   "area": "video",
+   "type": "pack",
+   "packType": "titles",
+   "installTo": "Títulos",
+   "items": 48,
+   "file": "nwd-titulos-vol-11-tecnologia-e-corporativo.nwdpack",
+   "sha256": "182a8ddc42cf4af351c0eca66ea938594d4905ac4c10e73a92c400e7c91b3481"
+  },
+  {
+   "id": "nwd.pack.nwd-titulos-vol-12-negocios-locais",
+   "category": "Video",
+   "kind": {
+    "pt": "Títulos · 48 itens",
+    "en": "Titles · 48 items"
+   },
+   "description": {
+    "pt": "48 títulos prontos.",
+    "en": "48 ready-made titles."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "0.2 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-vol-12-negocios-locais-1.0.0/nwd-titulos-vol-12-negocios-locais.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-titulos-vol-12-negocios-locais-1.0.0/nwd-titulos-vol-12-negocios-locais.nwdpack",
+   "image": "pack-nwd-titulos-vol-12-negocios-locais",
+   "comingSoon": false,
+   "name": "NWD Títulos Vol 12 - Negocios Locais",
+   "area": "video",
+   "type": "pack",
+   "packType": "titles",
+   "installTo": "Títulos",
+   "items": 48,
+   "file": "nwd-titulos-vol-12-negocios-locais.nwdpack",
+   "sha256": "02bc95e7f2d35a1946529450cb1e32492ffccdb42c16d4365a52357ee8a7c4a2"
+  },
+  {
+   "id": "nwd.pack.nwd-vfx-overlays-vol-01",
+   "category": "Video",
+   "kind": {
+    "pt": "Overlays · 22 itens",
+    "en": "Overlays · 22 items"
+   },
+   "description": {
+    "pt": "22 vídeos com transparência para pôr por cima.",
+    "en": "22 videos with transparency to place on top."
+   },
+   "version": "1.0.0",
+   "date": "2026-12-19",
+   "size": "122.6 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-vfx-overlays-vol-01-1.0.0/nwd-vfx-overlays-vol-01.nwdpack",
+   "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/nwd.pack.nwd-vfx-overlays-vol-01-1.0.0/nwd-vfx-overlays-vol-01.nwdpack",
+   "image": "pack-nwd-vfx-overlays-vol-01",
+   "comingSoon": false,
+   "name": "NWD VFX Overlays Vol 01",
+   "area": "video",
+   "type": "pack",
+   "packType": "overlays",
+   "installTo": "VFX Overlays",
+   "items": 22,
+   "file": "nwd-vfx-overlays-vol-01.nwdpack",
+   "sha256": "7e97f58f41665f93e9e386135bcd8a432b93d4ab9e36dd6678a28021b6507c30"
   }
  ],
  "bundles": [
