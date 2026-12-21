@@ -117,8 +117,8 @@
     "pt": "Compressor com quatro modos: Comp, Limit, Bus e Vintage.",
     "en": "Compressor with four modes: Comp, Limit, Bus and Vintage."
    },
-   "version": "0.1.4",
-   "date": "2026-12-20",
+   "version": "0.1.5",
+   "date": "2026-12-21",
    "size": "8 MB",
    "notes": [
     {
@@ -126,7 +126,7 @@
      "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/ALI-COMP-0.1.4/ALI-COMP-0.1.4-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/ALI-COMP-0.1.5/ALI-COMP-0.1.5-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/ALI-COMP-0.1.1/ALI-COMP-0.1.1-mac.zip",
    "image": "alicomp",
    "comingSoon": false
@@ -3301,6 +3301,66 @@
    "items": 22,
    "file": "nwd-vfx-overlays-vol-01.nwdpack",
    "sha256": "7e97f58f41665f93e9e386135bcd8a432b93d4ab9e36dd6678a28021b6507c30"
+  },
+  {
+   "id": "NEQ3 Transistor",
+   "category": "Classic",
+   "kind": {
+    "pt": "Equalizador Transistorizado",
+    "en": "Transistor Equalizer"
+   },
+   "description": {
+    "pt": "Equalizador transistorizado de 5 bandas, com mais punch, bandas dinâmicas, analisador e drive.",
+    "en": "5-band transistor equalizer with more punch, dynamic bands, analyzer and drive."
+   },
+   "version": "0.1.5",
+   "date": "2026-12-21",
+   "size": "8 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ3-Transistor-0.1.5/NEQ3-Transistor-0.1.5-win.zip",
+   "mac": "",
+   "image": "neq3",
+   "comingSoon": false
+  },
+  {
+   "id": "NEQ Tape",
+   "category": "Classic",
+   "kind": {
+    "pt": "Equalizador de Fita",
+    "en": "Tape Equalizer"
+   },
+   "description": {
+    "pt": "Equalizador com a cor de fita: 5 bandas, bandas dinâmicas, analisador e drive de fita.",
+    "en": "Equalizer with tape colour: 5 bands, dynamic bands, analyzer and tape drive."
+   },
+   "version": "0.1.5",
+   "date": "2026-12-21",
+   "size": "8 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ-Tape-0.1.5/NEQ-Tape-0.1.5-win.zip",
+   "mac": "",
+   "image": "neqtape",
+   "comingSoon": false
+  },
+  {
+   "id": "NWD Group Comp",
+   "category": "Classic",
+   "kind": {
+    "pt": "Compressor de Grupo",
+    "en": "Group Compressor"
+   },
+   "description": {
+    "pt": "Compressor para grupos e barramentos, com chave Stereo/Mono.",
+    "en": "Compressor for groups and buses, with a Stereo/Mono switch."
+   },
+   "version": "0.1.5",
+   "date": "2026-12-21",
+   "size": "8 MB",
+   "notes": [],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Group-Comp-0.1.5/NWD-Group-Comp-0.1.5-win.zip",
+   "mac": "",
+   "image": "groupcomp",
+   "comingSoon": false
   }
  ],
  "bundles": [
@@ -3336,6 +3396,7 @@
     "Hard Voice",
     "NWD AutoMix",
     "NWD ChronoBus",
+    "NWD Group Comp",
     "NWD Channel",
     "NWD X-Strip",
     "NWD MasterPro",
@@ -3365,6 +3426,8 @@
    "products": [
     "NEQ1",
     "NEQ2",
+    "NEQ3 Transistor",
+    "NEQ Tape",
     "ALI-COMP",
     "NWD Verb",
     "NWD Delay",
@@ -3415,8 +3478,8 @@
  ],
  "news": [],
  "center": {
-  "version": "0.1.4",
-  "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Center-0.1.4/NWD-Center-Setup-0.1.4.exe",
+  "version": "0.1.5",
+  "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Center-0.1.5/NWD-Center-Setup-0.1.5.exe",
   "mac": "",
   "notes": [
    {
