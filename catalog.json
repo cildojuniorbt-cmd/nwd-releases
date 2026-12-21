@@ -42,8 +42,8 @@
     "pt": "Delay híbrido: digital, fita, analógico, lo-fi, reverso, multi-cabeças, ambiente, shimmer e filtro.",
     "en": "Hybrid delay: digital, tape, analog, lo-fi, reverse, multi-head, ambient, shimmer and filter."
    },
-   "version": "0.1.3",
-   "date": "2026-12-18",
+   "version": "0.1.4",
+   "date": "2026-12-20",
    "size": "8 MB",
    "notes": [
     {
@@ -51,7 +51,7 @@
      "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Delay-0.1.3/NWD-Delay-0.1.3-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Delay-0.1.4/NWD-Delay-0.1.4-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Delay-0.1.1/NWD-Delay-0.1.1-mac.zip",
    "image": "ndelay",
    "comingSoon": false
@@ -117,16 +117,16 @@
     "pt": "Compressor com quatro modos: Comp, Limit, Bus e Vintage.",
     "en": "Compressor with four modes: Comp, Limit, Bus and Vintage."
    },
-   "version": "0.1.3",
-   "date": "2026-12-18",
-   "size": "21 MB",
+   "version": "0.1.4",
+   "date": "2026-12-20",
+   "size": "8 MB",
    "notes": [
     {
      "pt": "Presets por efeito, pasta Classic na DAW, linha FLUX em VST3 com presets.",
      "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/ALI-COMP-0.1.3/ALI-COMP-0.1.3-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/ALI-COMP-0.1.4/ALI-COMP-0.1.4-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/ALI-COMP-0.1.1/ALI-COMP-0.1.1-mac.zip",
    "image": "alicomp",
    "comingSoon": false
@@ -142,16 +142,16 @@
     "pt": "Equalizador analógico com válvula, transistor e fita.",
     "en": "Analog equalizer with tube, transistor and tape."
    },
-   "version": "0.1.3",
-   "date": "2026-12-18",
-   "size": "23 MB",
+   "version": "0.1.4",
+   "date": "2026-12-20",
+   "size": "8 MB",
    "notes": [
     {
      "pt": "Presets por efeito, pasta Classic na DAW, linha FLUX em VST3 com presets.",
      "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ1-0.1.3/NEQ1-0.1.3-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ1-0.1.4/NEQ1-0.1.4-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ1-0.1.1/NEQ1-0.1.1-mac.zip",
    "image": "neq1",
    "comingSoon": false
@@ -167,8 +167,8 @@
     "pt": "Equalizador digital paramétrico, dinâmico e de fase linear.",
     "en": "Digital parametric, dynamic and linear-phase equalizer."
    },
-   "version": "0.1.3",
-   "date": "2026-12-18",
+   "version": "0.1.4",
+   "date": "2026-12-20",
    "size": "10 MB",
    "notes": [
     {
@@ -176,7 +176,7 @@
      "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ2-0.1.3/NEQ2-0.1.3-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ2-0.1.4/NEQ2-0.1.4-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ2-0.1.1/NEQ2-0.1.1-mac.zip",
    "image": "neq2",
    "comingSoon": false
@@ -192,16 +192,16 @@
     "pt": "Ganho, largura, polaridade e mono.",
     "en": "Gain, width, polarity and mono."
    },
-   "version": "0.1.3",
-   "date": "2026-12-18",
-   "size": "22 MB",
+   "version": "0.1.4",
+   "date": "2026-12-20",
+   "size": "23 MB",
    "notes": [
     {
      "pt": "Presets por efeito, pasta Classic na DAW, linha FLUX em VST3 com presets.",
      "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Trim-0.1.3/NWD-Trim-0.1.3-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Trim-0.1.4/NWD-Trim-0.1.4-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Trim-0.1.1/NWD-Trim-0.1.1-mac.zip",
    "image": "ntrim",
    "comingSoon": false
@@ -217,16 +217,16 @@
     "pt": "Master completo: EQ, dinâmica, saturação, estéreo, limiter e match.",
     "en": "Complete mastering: EQ, dynamics, saturation, stereo, limiter and match."
    },
-   "version": "0.1.3",
-   "date": "2026-12-18",
-   "size": "14 MB",
+   "version": "0.1.4",
+   "date": "2026-12-20",
+   "size": "9 MB",
    "notes": [
     {
      "pt": "Presets por efeito, pasta Classic na DAW, linha FLUX em VST3 com presets.",
      "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-MasterPro-0.1.3/NWD-MasterPro-0.1.3-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-MasterPro-0.1.4/NWD-MasterPro-0.1.4-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-MasterPro-0.1.1/NWD-MasterPro-0.1.1-mac.zip",
    "image": "masterpro",
    "comingSoon": false
@@ -242,16 +242,16 @@
     "pt": "Voz pronta: EQ, compressão, de-esser, afinação, reverb e delay.",
     "en": "Finished vocals: EQ, compression, de-esser, tuning, reverb and delay."
    },
-   "version": "0.1.3",
-   "date": "2026-12-18",
-   "size": "11 MB",
+   "version": "0.1.4",
+   "date": "2026-12-20",
+   "size": "9 MB",
    "notes": [
     {
      "pt": "Presets por efeito, pasta Classic na DAW, linha FLUX em VST3 com presets.",
      "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/Hard-Voice-0.1.3/Hard-Voice-0.1.3-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/Hard-Voice-0.1.4/Hard-Voice-0.1.4-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/Hard-Voice-0.1.1/Hard-Voice-0.1.1-mac.zip",
    "image": "hardvoice",
    "comingSoon": false
@@ -267,8 +267,8 @@
     "pt": "Uma instância por faixa e uma no master: a mix se equilibra sozinha.",
     "en": "One instance per track and one on the master: the mix balances itself."
    },
-   "version": "0.1.3",
-   "date": "2026-12-18",
+   "version": "0.1.4",
+   "date": "2026-12-20",
    "size": "20 MB",
    "notes": [
     {
@@ -276,7 +276,7 @@
      "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-AutoMix-0.1.3/NWD-AutoMix-0.1.3-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-AutoMix-0.1.4/NWD-AutoMix-0.1.4-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-AutoMix-0.1.1/NWD-AutoMix-0.1.1-mac.zip",
    "image": "automix",
    "comingSoon": false
