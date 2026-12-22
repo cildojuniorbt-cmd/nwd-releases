@@ -17,16 +17,16 @@
     "pt": "Reverb com oito tipos: sala, hall, plate, chamber, mola, shimmer, vintage e gated.",
     "en": "Reverb with eight types: room, hall, plate, chamber, spring, shimmer, vintage and gated."
    },
-   "version": "0.1.3",
-   "date": "2026-12-18",
+   "version": "0.1.6",
+   "date": "2026-12-22",
    "size": "9 MB",
    "notes": [
     {
-     "pt": "Presets por efeito, pasta Classic na DAW, linha FLUX em VST3 com presets.",
-     "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
+     "pt": "ALI-COMP e Group Comp so compressor, mais limpos, preset Default e duplo clique para digitar valores",
+     "en": "ALI-COMP and Group Comp compressor only, cleaner, Default preset and double-click to type values"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Verb-0.1.3/NWD-Verb-0.1.3-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Verb-0.1.6/NWD-Verb-0.1.6-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Verb-0.1.1/NWD-Verb-0.1.1-mac.zip",
    "image": "nverb",
    "comingSoon": false
@@ -42,16 +42,16 @@
     "pt": "Delay híbrido: digital, fita, analógico, lo-fi, reverso, multi-cabeças, ambiente, shimmer e filtro.",
     "en": "Hybrid delay: digital, tape, analog, lo-fi, reverse, multi-head, ambient, shimmer and filter."
    },
-   "version": "0.1.4",
-   "date": "2026-12-20",
+   "version": "0.1.6",
+   "date": "2026-12-22",
    "size": "8 MB",
    "notes": [
     {
-     "pt": "Presets por efeito, pasta Classic na DAW, linha FLUX em VST3 com presets.",
-     "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
+     "pt": "ALI-COMP e Group Comp so compressor, mais limpos, preset Default e duplo clique para digitar valores",
+     "en": "ALI-COMP and Group Comp compressor only, cleaner, Default preset and double-click to type values"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Delay-0.1.4/NWD-Delay-0.1.4-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Delay-0.1.6/NWD-Delay-0.1.6-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Delay-0.1.1/NWD-Delay-0.1.1-mac.zip",
    "image": "ndelay",
    "comingSoon": false
@@ -67,16 +67,16 @@
     "pt": "Cola de bus com VU, threshold, ratio, ataque, release automático e caráter.",
     "en": "Bus glue with VU meters, threshold, ratio, attack, auto release and character."
    },
-   "version": "0.1.3",
-   "date": "2026-12-18",
+   "version": "0.1.6",
+   "date": "2026-12-22",
    "size": "9 MB",
    "notes": [
     {
-     "pt": "Presets por efeito, pasta Classic na DAW, linha FLUX em VST3 com presets.",
-     "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
+     "pt": "ALI-COMP e Group Comp so compressor, mais limpos, preset Default e duplo clique para digitar valores",
+     "en": "ALI-COMP and Group Comp compressor only, cleaner, Default preset and double-click to type values"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-ChronoBus-0.1.3/NWD-ChronoBus-0.1.3-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-ChronoBus-0.1.6/NWD-ChronoBus-0.1.6-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-ChronoBus-0.1.1/NWD-ChronoBus-0.1.1-mac.zip",
    "image": "chronobus",
    "comingSoon": false
@@ -92,16 +92,16 @@
     "pt": "Pré, HPF, EQ de 4 bandas e compressor, com circuito Console ou Valve.",
     "en": "Preamp, HPF, 4-band EQ and compressor, with Console or Valve circuit."
    },
-   "version": "0.1.3",
-   "date": "2026-12-18",
+   "version": "0.1.6",
+   "date": "2026-12-22",
    "size": "8 MB",
    "notes": [
     {
-     "pt": "Presets por efeito, pasta Classic na DAW, linha FLUX em VST3 com presets.",
-     "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
+     "pt": "ALI-COMP e Group Comp so compressor, mais limpos, preset Default e duplo clique para digitar valores",
+     "en": "ALI-COMP and Group Comp compressor only, cleaner, Default preset and double-click to type values"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Channel-0.1.3/NWD-Channel-0.1.3-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Channel-0.1.6/NWD-Channel-0.1.6-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Channel-0.1.1/NWD-Channel-0.1.1-mac.zip",
    "image": "channel",
    "comingSoon": false
@@ -114,19 +114,19 @@
     "en": "Compressor"
    },
    "description": {
-    "pt": "Compressor com quatro modos: Comp, Limit, Bus e Vintage.",
-    "en": "Compressor with four modes: Comp, Limit, Bus and Vintage."
+    "pt": "Compressor limpo, com Knee, HPF no detector, Mix e Auto Release.",
+    "en": "Clean compressor with Knee, detector HPF, Mix and Auto Release."
    },
-   "version": "0.1.5",
-   "date": "2026-12-21",
+   "version": "0.1.6",
+   "date": "2026-12-22",
    "size": "8 MB",
    "notes": [
     {
-     "pt": "Presets por efeito, pasta Classic na DAW, linha FLUX em VST3 com presets.",
-     "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
+     "pt": "ALI-COMP e Group Comp so compressor, mais limpos, preset Default e duplo clique para digitar valores",
+     "en": "ALI-COMP and Group Comp compressor only, cleaner, Default preset and double-click to type values"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/ALI-COMP-0.1.5/ALI-COMP-0.1.5-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/ALI-COMP-0.1.6/ALI-COMP-0.1.6-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/ALI-COMP-0.1.1/ALI-COMP-0.1.1-mac.zip",
    "image": "alicomp",
    "comingSoon": false
@@ -135,23 +135,23 @@
    "id": "NEQ1",
    "category": "Classic",
    "kind": {
-    "pt": "Equalizador Analógico",
-    "en": "Analog Equalizer"
+    "pt": "Equalizador Valvulado",
+    "en": "Tube Equalizer"
    },
    "description": {
-    "pt": "Equalizador analógico com válvula, transistor e fita.",
-    "en": "Analog equalizer with tube, transistor and tape."
+    "pt": "Equalizador valvulado de 5 bandas com bandas dinâmicas, analisador e drive.",
+    "en": "5-band tube equalizer with dynamic bands, analyzer and drive."
    },
-   "version": "0.1.4",
-   "date": "2026-12-20",
+   "version": "0.1.6",
+   "date": "2026-12-22",
    "size": "8 MB",
    "notes": [
     {
-     "pt": "Presets por efeito, pasta Classic na DAW, linha FLUX em VST3 com presets.",
-     "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
+     "pt": "ALI-COMP e Group Comp so compressor, mais limpos, preset Default e duplo clique para digitar valores",
+     "en": "ALI-COMP and Group Comp compressor only, cleaner, Default preset and double-click to type values"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ1-0.1.4/NEQ1-0.1.4-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ1-0.1.6/NEQ1-0.1.6-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ1-0.1.1/NEQ1-0.1.1-mac.zip",
    "image": "neq1",
    "comingSoon": false
@@ -167,16 +167,16 @@
     "pt": "Equalizador digital paramétrico, dinâmico e de fase linear.",
     "en": "Digital parametric, dynamic and linear-phase equalizer."
    },
-   "version": "0.1.4",
-   "date": "2026-12-20",
+   "version": "0.1.6",
+   "date": "2026-12-22",
    "size": "10 MB",
    "notes": [
     {
-     "pt": "Presets por efeito, pasta Classic na DAW, linha FLUX em VST3 com presets.",
-     "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
+     "pt": "ALI-COMP e Group Comp so compressor, mais limpos, preset Default e duplo clique para digitar valores",
+     "en": "ALI-COMP and Group Comp compressor only, cleaner, Default preset and double-click to type values"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ2-0.1.4/NEQ2-0.1.4-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ2-0.1.6/NEQ2-0.1.6-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ2-0.1.1/NEQ2-0.1.1-mac.zip",
    "image": "neq2",
    "comingSoon": false
@@ -192,16 +192,16 @@
     "pt": "Ganho, largura, polaridade e mono.",
     "en": "Gain, width, polarity and mono."
    },
-   "version": "0.1.4",
-   "date": "2026-12-20",
+   "version": "0.1.6",
+   "date": "2026-12-22",
    "size": "23 MB",
    "notes": [
     {
-     "pt": "Presets por efeito, pasta Classic na DAW, linha FLUX em VST3 com presets.",
-     "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
+     "pt": "ALI-COMP e Group Comp so compressor, mais limpos, preset Default e duplo clique para digitar valores",
+     "en": "ALI-COMP and Group Comp compressor only, cleaner, Default preset and double-click to type values"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Trim-0.1.4/NWD-Trim-0.1.4-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Trim-0.1.6/NWD-Trim-0.1.6-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Trim-0.1.1/NWD-Trim-0.1.1-mac.zip",
    "image": "ntrim",
    "comingSoon": false
@@ -217,16 +217,16 @@
     "pt": "Master completo: EQ, dinâmica, saturação, estéreo, limiter e match.",
     "en": "Complete mastering: EQ, dynamics, saturation, stereo, limiter and match."
    },
-   "version": "0.1.4",
-   "date": "2026-12-20",
+   "version": "0.1.6",
+   "date": "2026-12-22",
    "size": "9 MB",
    "notes": [
     {
-     "pt": "Presets por efeito, pasta Classic na DAW, linha FLUX em VST3 com presets.",
-     "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
+     "pt": "ALI-COMP e Group Comp so compressor, mais limpos, preset Default e duplo clique para digitar valores",
+     "en": "ALI-COMP and Group Comp compressor only, cleaner, Default preset and double-click to type values"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-MasterPro-0.1.4/NWD-MasterPro-0.1.4-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-MasterPro-0.1.6/NWD-MasterPro-0.1.6-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-MasterPro-0.1.1/NWD-MasterPro-0.1.1-mac.zip",
    "image": "masterpro",
    "comingSoon": false
@@ -242,16 +242,16 @@
     "pt": "Voz pronta: EQ, compressão, de-esser, afinação, reverb e delay.",
     "en": "Finished vocals: EQ, compression, de-esser, tuning, reverb and delay."
    },
-   "version": "0.1.4",
-   "date": "2026-12-20",
+   "version": "0.1.6",
+   "date": "2026-12-22",
    "size": "9 MB",
    "notes": [
     {
-     "pt": "Presets por efeito, pasta Classic na DAW, linha FLUX em VST3 com presets.",
-     "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
+     "pt": "ALI-COMP e Group Comp so compressor, mais limpos, preset Default e duplo clique para digitar valores",
+     "en": "ALI-COMP and Group Comp compressor only, cleaner, Default preset and double-click to type values"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/Hard-Voice-0.1.4/Hard-Voice-0.1.4-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/Hard-Voice-0.1.6/Hard-Voice-0.1.6-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/Hard-Voice-0.1.1/Hard-Voice-0.1.1-mac.zip",
    "image": "hardvoice",
    "comingSoon": false
@@ -267,16 +267,16 @@
     "pt": "Uma instância por faixa e uma no master: a mix se equilibra sozinha.",
     "en": "One instance per track and one on the master: the mix balances itself."
    },
-   "version": "0.1.4",
-   "date": "2026-12-20",
+   "version": "0.1.6",
+   "date": "2026-12-22",
    "size": "20 MB",
    "notes": [
     {
-     "pt": "Presets por efeito, pasta Classic na DAW, linha FLUX em VST3 com presets.",
-     "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
+     "pt": "ALI-COMP e Group Comp so compressor, mais limpos, preset Default e duplo clique para digitar valores",
+     "en": "ALI-COMP and Group Comp compressor only, cleaner, Default preset and double-click to type values"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-AutoMix-0.1.4/NWD-AutoMix-0.1.4-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-AutoMix-0.1.6/NWD-AutoMix-0.1.6-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-AutoMix-0.1.1/NWD-AutoMix-0.1.1-mac.zip",
    "image": "automix",
    "comingSoon": false
@@ -292,11 +292,16 @@
     "pt": "Mesa de som ao vivo com os plugins NWD dentro: qualquer interface, canais, inserts, rack, cenas e gravação. Vem de brinde em qualquer bundle.",
     "en": "Live mixing console with the NWD plugins inside: any interface, channels, inserts, rack, scenes and recording. Free with any bundle."
    },
-   "version": "0.1.4",
-   "date": "2026-12-20",
+   "version": "0.1.6",
+   "date": "2026-12-22",
    "size": "43 MB",
-   "notes": [],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Mix-Rack-0.1.4/NWD-Mix-Rack-0.1.4-win.zip",
+   "notes": [
+    {
+     "pt": "ALI-COMP e Group Comp so compressor, mais limpos, preset Default e duplo clique para digitar valores",
+     "en": "ALI-COMP and Group Comp compressor only, cleaner, Default preset and double-click to type values"
+    }
+   ],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Mix-Rack-0.1.6/NWD-Mix-Rack-0.1.6-win.zip",
    "mac": "",
    "image": "mixrack",
    "comingSoon": false,
@@ -323,16 +328,16 @@
     "pt": "Restauração de voz: tira ruído (com LEARN), eco da sala, estalos e zumbido 50/60 Hz.",
     "en": "Voice restoration: removes noise (with LEARN), room echo, clicks and 50/60 Hz hum."
    },
-   "version": "0.1.3",
-   "date": "2026-12-18",
+   "version": "0.1.6",
+   "date": "2026-12-22",
    "size": "9 MB",
    "notes": [
     {
-     "pt": "Presets por efeito, pasta Classic na DAW, linha FLUX em VST3 com presets.",
-     "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
+     "pt": "ALI-COMP e Group Comp so compressor, mais limpos, preset Default e duplo clique para digitar valores",
+     "en": "ALI-COMP and Group Comp compressor only, cleaner, Default preset and double-click to type values"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/FLUX-Clear-Voice-0.1.3/FLUX-Clear-Voice-0.1.3-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/FLUX-Clear-Voice-0.1.6/FLUX-Clear-Voice-0.1.6-win.zip",
    "mac": "",
    "image": "flux_clearvoice",
    "comingSoon": false,
@@ -466,16 +471,16 @@
     "pt": "Equalizador dinâmico de 7 bandas, fase linear, Mid/Side.",
     "en": "7-band dynamic equalizer, linear phase, Mid/Side."
    },
-   "version": "0.1.3",
-   "date": "2026-12-18",
+   "version": "0.1.6",
+   "date": "2026-12-22",
    "size": "9 MB",
    "notes": [
     {
-     "pt": "Presets por efeito, pasta Classic na DAW, linha FLUX em VST3 com presets.",
-     "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
+     "pt": "ALI-COMP e Group Comp so compressor, mais limpos, preset Default e duplo clique para digitar valores",
+     "en": "ALI-COMP and Group Comp compressor only, cleaner, Default preset and double-click to type values"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/FLUX-EQ-X-0.1.3/FLUX-EQ-X-0.1.3-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/FLUX-EQ-X-0.1.6/FLUX-EQ-X-0.1.6-win.zip",
    "mac": "",
    "image": "flux_eqx",
    "comingSoon": false,
@@ -789,16 +794,16 @@
     "pt": "Compressor FET de barramento.",
     "en": "FET bus compressor."
    },
-   "version": "0.1.3",
-   "date": "2026-12-18",
+   "version": "0.1.6",
+   "date": "2026-12-22",
    "size": "9 MB",
    "notes": [
     {
-     "pt": "Presets por efeito, pasta Classic na DAW, linha FLUX em VST3 com presets.",
-     "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
+     "pt": "ALI-COMP e Group Comp so compressor, mais limpos, preset Default e duplo clique para digitar valores",
+     "en": "ALI-COMP and Group Comp compressor only, cleaner, Default preset and double-click to type values"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/FLUX-Comp-D-0.1.3/FLUX-Comp-D-0.1.3-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/FLUX-Comp-D-0.1.6/FLUX-Comp-D-0.1.6-win.zip",
    "mac": "",
    "image": "flux_compd",
    "comingSoon": false,
@@ -923,16 +928,16 @@
     "pt": "Limitador true peak, mostra dBTP e LUFS.",
     "en": "True peak limiter, shows dBTP and LUFS."
    },
-   "version": "0.1.3",
-   "date": "2026-12-18",
+   "version": "0.1.6",
+   "date": "2026-12-22",
    "size": "9 MB",
    "notes": [
     {
-     "pt": "Presets por efeito, pasta Classic na DAW, linha FLUX em VST3 com presets.",
-     "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
+     "pt": "ALI-COMP e Group Comp so compressor, mais limpos, preset Default e duplo clique para digitar valores",
+     "en": "ALI-COMP and Group Comp compressor only, cleaner, Default preset and double-click to type values"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/FLUX-Limit-X-0.1.3/FLUX-Limit-X-0.1.3-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/FLUX-Limit-X-0.1.6/FLUX-Limit-X-0.1.6-win.zip",
    "mac": "",
    "image": "flux_limitx",
    "comingSoon": false,
@@ -1057,16 +1062,16 @@
     "pt": "Reverb com saturação analógica.",
     "en": "Reverb with analog saturation."
    },
-   "version": "0.1.3",
-   "date": "2026-12-18",
+   "version": "0.1.6",
+   "date": "2026-12-22",
    "size": "9 MB",
    "notes": [
     {
-     "pt": "Presets por efeito, pasta Classic na DAW, linha FLUX em VST3 com presets.",
-     "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
+     "pt": "ALI-COMP e Group Comp so compressor, mais limpos, preset Default e duplo clique para digitar valores",
+     "en": "ALI-COMP and Group Comp compressor only, cleaner, Default preset and double-click to type values"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/FLUX-Space-Verb-0.1.3/FLUX-Space-Verb-0.1.3-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/FLUX-Space-Verb-0.1.6/FLUX-Space-Verb-0.1.6-win.zip",
    "mac": "",
    "image": "flux_spaceverb",
    "comingSoon": false,
@@ -1191,16 +1196,16 @@
     "pt": "Medidor de loudness (EBU R128), true peak, espectro e fase.",
     "en": "Loudness meter (EBU R128), true peak, spectrum and phase."
    },
-   "version": "0.1.3",
-   "date": "2026-12-18",
+   "version": "0.1.6",
+   "date": "2026-12-22",
    "size": "9 MB",
    "notes": [
     {
-     "pt": "Presets por efeito, pasta Classic na DAW, linha FLUX em VST3 com presets.",
-     "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
+     "pt": "ALI-COMP e Group Comp so compressor, mais limpos, preset Default e duplo clique para digitar valores",
+     "en": "ALI-COMP and Group Comp compressor only, cleaner, Default preset and double-click to type values"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/FLUX-Meter-Pro-0.1.3/FLUX-Meter-Pro-0.1.3-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/FLUX-Meter-Pro-0.1.6/FLUX-Meter-Pro-0.1.6-win.zip",
    "mac": "",
    "image": "flux_meterpro",
    "comingSoon": false,
@@ -1298,16 +1303,16 @@
     "pt": "Pré de válvula, transistor ou fita, mais ganho.",
     "en": "Tube, transistor or tape preamp, plus gain."
    },
-   "version": "0.1.3",
-   "date": "2026-12-18",
+   "version": "0.1.6",
+   "date": "2026-12-22",
    "size": "9 MB",
    "notes": [
     {
-     "pt": "Presets por efeito, pasta Classic na DAW, linha FLUX em VST3 com presets.",
-     "en": "Presets by effect, Classic folder in the DAW, FLUX line as VST3 with presets."
+     "pt": "ALI-COMP e Group Comp so compressor, mais limpos, preset Default e duplo clique para digitar valores",
+     "en": "ALI-COMP and Group Comp compressor only, cleaner, Default preset and double-click to type values"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/FLUX-Pre-Amp-0.1.3/FLUX-Pre-Amp-0.1.3-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/FLUX-Pre-Amp-0.1.6/FLUX-Pre-Amp-0.1.6-win.zip",
    "mac": "",
    "image": "flux_preamp",
    "comingSoon": false,
@@ -1460,11 +1465,16 @@
     "pt": "Pré com 4 circuitos (Limpo, Console, Classe A, Válvula), HPF, gate, EQ de 4 bandas, compressor e fader.",
     "en": "Preamp with 4 circuits (Clean, Console, Class A, Tube), HPF, gate, 4-band EQ, compressor and fader."
    },
-   "version": "0.1.4",
-   "date": "2026-12-20",
+   "version": "0.1.6",
+   "date": "2026-12-22",
    "size": "8 MB",
-   "notes": [],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-X-Strip-0.1.4/NWD-X-Strip-0.1.4-win.zip",
+   "notes": [
+    {
+     "pt": "ALI-COMP e Group Comp so compressor, mais limpos, preset Default e duplo clique para digitar valores",
+     "en": "ALI-COMP and Group Comp compressor only, cleaner, Default preset and double-click to type values"
+    }
+   ],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-X-Strip-0.1.6/NWD-X-Strip-0.1.6-win.zip",
    "mac": "",
    "image": "xstrip",
    "comingSoon": false
@@ -3313,11 +3323,16 @@
     "pt": "Equalizador transistorizado de 5 bandas, com mais punch, bandas dinâmicas, analisador e drive.",
     "en": "5-band transistor equalizer with more punch, dynamic bands, analyzer and drive."
    },
-   "version": "0.1.5",
-   "date": "2026-12-21",
+   "version": "0.1.6",
+   "date": "2026-12-22",
    "size": "8 MB",
-   "notes": [],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ3-Transistor-0.1.5/NEQ3-Transistor-0.1.5-win.zip",
+   "notes": [
+    {
+     "pt": "ALI-COMP e Group Comp so compressor, mais limpos, preset Default e duplo clique para digitar valores",
+     "en": "ALI-COMP and Group Comp compressor only, cleaner, Default preset and double-click to type values"
+    }
+   ],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ3-Transistor-0.1.6/NEQ3-Transistor-0.1.6-win.zip",
    "mac": "",
    "image": "neq3",
    "comingSoon": false
@@ -3333,11 +3348,16 @@
     "pt": "Equalizador com a cor de fita: 5 bandas, bandas dinâmicas, analisador e drive de fita.",
     "en": "Equalizer with tape colour: 5 bands, dynamic bands, analyzer and tape drive."
    },
-   "version": "0.1.5",
-   "date": "2026-12-21",
+   "version": "0.1.6",
+   "date": "2026-12-22",
    "size": "8 MB",
-   "notes": [],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ-Tape-0.1.5/NEQ-Tape-0.1.5-win.zip",
+   "notes": [
+    {
+     "pt": "ALI-COMP e Group Comp so compressor, mais limpos, preset Default e duplo clique para digitar valores",
+     "en": "ALI-COMP and Group Comp compressor only, cleaner, Default preset and double-click to type values"
+    }
+   ],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ-Tape-0.1.6/NEQ-Tape-0.1.6-win.zip",
    "mac": "",
    "image": "neqtape",
    "comingSoon": false
@@ -3353,11 +3373,16 @@
     "pt": "Compressor para grupos e barramentos, com chave Stereo/Mono.",
     "en": "Compressor for groups and buses, with a Stereo/Mono switch."
    },
-   "version": "0.1.5",
-   "date": "2026-12-21",
+   "version": "0.1.6",
+   "date": "2026-12-22",
    "size": "8 MB",
-   "notes": [],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Group-Comp-0.1.5/NWD-Group-Comp-0.1.5-win.zip",
+   "notes": [
+    {
+     "pt": "ALI-COMP e Group Comp so compressor, mais limpos, preset Default e duplo clique para digitar valores",
+     "en": "ALI-COMP and Group Comp compressor only, cleaner, Default preset and double-click to type values"
+    }
+   ],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Group-Comp-0.1.6/NWD-Group-Comp-0.1.6-win.zip",
    "mac": "",
    "image": "groupcomp",
    "comingSoon": false
@@ -3478,8 +3503,8 @@
  ],
  "news": [],
  "center": {
-  "version": "0.1.5",
-  "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Center-0.1.5/NWD-Center-Setup-0.1.5.exe",
+  "version": "0.1.6",
+  "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Center-0.1.6/NWD-Center-Setup-0.1.6.exe",
   "mac": "",
   "notes": [
    {
