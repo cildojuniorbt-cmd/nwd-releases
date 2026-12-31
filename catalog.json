@@ -3035,7 +3035,7 @@
     "pt": "Compressor para grupos e barramentos, com chave Stereo/Mono.",
     "en": "Compressor for groups and buses, with a Stereo/Mono switch."
    },
-   "version": "0.1.9",
+   "version": "0.1.10",
    "date": "2026-12-31",
    "size": "7 MB",
    "notes": [
@@ -3044,7 +3044,7 @@
      "en": "Fixes and improvements"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Group-Comp-0.1.9/NWD-Group-Comp-0.1.9-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Group-Comp-0.1.10/NWD-Group-Comp-0.1.10-win.zip",
    "mac": "",
    "image": "groupcomp",
    "comingSoon": false
@@ -3060,7 +3060,7 @@
     "pt": "O caráter de 19 microfones em 6 famílias, com padrão polar, proximidade, corpo, ar e saturação.",
     "en": "The character of 19 microphones in 6 families, with polar pattern, proximity, body, air and saturation."
    },
-   "version": "0.1.9",
+   "version": "0.1.10",
    "date": "2026-12-31",
    "size": "19 MB",
    "notes": [
@@ -3069,7 +3069,7 @@
      "en": "Fixes and improvements"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Mic-DNA-0.1.9/NWD-Mic-DNA-0.1.9-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Mic-DNA-0.1.10/NWD-Mic-DNA-0.1.10-win.zip",
    "mac": "",
    "image": "micdna",
    "comingSoon": false
@@ -3118,7 +3118,7 @@
     "pt": "Edita a pista de voz sozinho: acerta o volume das palavras, tira as respirações e salva um WAV novo no mesmo formato e na mesma posição. Vem de brinde em qualquer bundle.",
     "en": "Edits a vocal track by itself: evens out the words, removes the breaths and saves a new WAV in the same format and position. Free with any bundle."
    },
-   "version": "0.1.9",
+   "version": "0.1.10",
    "date": "2026-12-31",
    "size": "4 MB",
    "notes": [
@@ -3127,7 +3127,7 @@
      "en": "Fixes and improvements"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Track-Edit-0.1.9/NWD-Track-Edit-0.1.9-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Track-Edit-0.1.10/NWD-Track-Edit-0.1.10-win.zip",
    "mac": "",
    "image": "trackedit",
    "comingSoon": false,
