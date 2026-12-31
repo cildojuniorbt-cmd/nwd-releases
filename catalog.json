@@ -217,7 +217,7 @@
     "pt": "Master completo: EQ, dinâmica, saturação, estéreo, limiter e match.",
     "en": "Complete mastering: EQ, dynamics, saturation, stereo, limiter and match."
    },
-   "version": "0.1.9",
+   "version": "0.1.11",
    "date": "2026-12-31",
    "size": "9 MB",
    "notes": [
@@ -226,7 +226,7 @@
      "en": "Fixes and improvements"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-MasterPro-0.1.9/NWD-MasterPro-0.1.9-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-MasterPro-0.1.11/NWD-MasterPro-0.1.11-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-MasterPro-0.1.1/NWD-MasterPro-0.1.1-mac.zip",
    "image": "masterpro",
    "comingSoon": false
@@ -242,7 +242,7 @@
     "pt": "Voz pronta: EQ, compressão, de-esser, afinação, reverb e delay.",
     "en": "Finished vocals: EQ, compression, de-esser, tuning, reverb and delay."
    },
-   "version": "0.1.9",
+   "version": "0.1.11",
    "date": "2026-12-31",
    "size": "9 MB",
    "notes": [
@@ -251,7 +251,7 @@
      "en": "Fixes and improvements"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/Hard-Voice-0.1.9/Hard-Voice-0.1.9-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/Hard-Voice-0.1.11/Hard-Voice-0.1.11-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/Hard-Voice-0.1.1/Hard-Voice-0.1.1-mac.zip",
    "image": "hardvoice",
    "comingSoon": false
@@ -267,7 +267,7 @@
     "pt": "Uma instância por faixa e uma no master: a mix se equilibra sozinha.",
     "en": "One instance per track and one on the master: the mix balances itself."
    },
-   "version": "0.1.9",
+   "version": "0.1.11",
    "date": "2026-12-31",
    "size": "20 MB",
    "notes": [
@@ -276,7 +276,7 @@
      "en": "Fixes and improvements"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-AutoMix-0.1.9/NWD-AutoMix-0.1.9-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-AutoMix-0.1.11/NWD-AutoMix-0.1.11-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-AutoMix-0.1.1/NWD-AutoMix-0.1.1-mac.zip",
    "image": "automix",
    "comingSoon": false
