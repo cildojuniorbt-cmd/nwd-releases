@@ -3108,7 +3108,8 @@
    "comingSoon": false
   },
   {
-   "id": "NWD Track Edit",
+   "id": "NWD Voice Edit",
+   "replaces": "NWD Track Edit",
    "category": "Classic",
    "kind": {
     "pt": "Editor de voz (brinde nos bundles)",
@@ -3118,7 +3119,7 @@
     "pt": "Edita a pista de voz sozinho: acerta o volume das palavras, tira as respirações e salva um WAV novo no mesmo formato e na mesma posição. Vem de brinde em qualquer bundle.",
     "en": "Edits a vocal track by itself: evens out the words, removes the breaths and saves a new WAV in the same format and position. Free with any bundle."
    },
-   "version": "0.1.17",
+   "version": "0.1.18",
    "date": "2027-01-01",
    "size": "4 MB",
    "notes": [
@@ -3127,7 +3128,7 @@
      "en": "Fixes and improvements"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Track-Edit-0.1.17/NWD-Track-Edit-0.1.17-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Voice-Edit-0.1.18/NWD-Voice-Edit-0.1.18-win.zip",
    "mac": "",
    "image": "trackedit",
    "comingSoon": false,
@@ -3175,7 +3176,7 @@
     "NWD X-Strip",
     "NWD MasterPro",
     "NWD Mix Rack",
-    "NWD Track Edit",
+    "NWD Voice Edit",
     "nwd.clearvoice",
     "nwd.eqx",
     "nwd.compd",
@@ -3209,7 +3210,7 @@
     "NWD Delay",
     "NWD Trim",
     "NWD Mix Rack",
-    "NWD Track Edit",
+    "NWD Voice Edit",
     "nwd.clearvoice",
     "nwd.eqx",
     "nwd.compd",
@@ -3242,7 +3243,7 @@
     "NWD Verb",
     "NWD Delay",
     "NWD Mix Rack",
-    "NWD Track Edit",
+    "NWD Voice Edit",
     "nwd.clearvoice",
     "nwd.eqx",
     "nwd.compd",
@@ -3258,8 +3259,8 @@
  ],
  "news": [],
  "center": {
-  "version": "0.1.8",
-  "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Center-0.1.8/NWD-Center-Setup-0.1.8.exe",
+  "version": "0.1.18",
+  "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Center-0.1.18/NWD-Center-Setup-0.1.18.exe",
   "mac": "",
   "notes": [
    {
