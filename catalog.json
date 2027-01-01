@@ -142,8 +142,8 @@
     "pt": "Equalizador valvulado de 5 bandas com bandas dinâmicas, analisador e drive.",
     "en": "5-band tube equalizer with dynamic bands, analyzer and drive."
    },
-   "version": "0.1.9",
-   "date": "2026-12-31",
+   "version": "0.1.12",
+   "date": "2027-01-01",
    "size": "8 MB",
    "notes": [
     {
@@ -151,7 +151,7 @@
      "en": "Fixes and improvements"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ1-0.1.9/NEQ1-0.1.9-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ1-0.1.12/NEQ1-0.1.12-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ1-0.1.1/NEQ1-0.1.1-mac.zip",
    "image": "neq1",
    "comingSoon": false
@@ -217,8 +217,8 @@
     "pt": "Master completo: EQ, dinâmica, saturação, estéreo, limiter e match.",
     "en": "Complete mastering: EQ, dynamics, saturation, stereo, limiter and match."
    },
-   "version": "0.1.11",
-   "date": "2026-12-31",
+   "version": "0.1.12",
+   "date": "2027-01-01",
    "size": "9 MB",
    "notes": [
     {
@@ -226,7 +226,7 @@
      "en": "Fixes and improvements"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-MasterPro-0.1.11/NWD-MasterPro-0.1.11-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-MasterPro-0.1.12/NWD-MasterPro-0.1.12-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-MasterPro-0.1.1/NWD-MasterPro-0.1.1-mac.zip",
    "image": "masterpro",
    "comingSoon": false
@@ -242,8 +242,8 @@
     "pt": "Voz pronta: EQ, compressão, de-esser, afinação, reverb e delay.",
     "en": "Finished vocals: EQ, compression, de-esser, tuning, reverb and delay."
    },
-   "version": "0.1.11",
-   "date": "2026-12-31",
+   "version": "0.1.12",
+   "date": "2027-01-01",
    "size": "9 MB",
    "notes": [
     {
@@ -251,7 +251,7 @@
      "en": "Fixes and improvements"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/Hard-Voice-0.1.11/Hard-Voice-0.1.11-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/Hard-Voice-0.1.12/Hard-Voice-0.1.12-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/Hard-Voice-0.1.1/Hard-Voice-0.1.1-mac.zip",
    "image": "hardvoice",
    "comingSoon": false
@@ -267,8 +267,8 @@
     "pt": "Uma instância por faixa e uma no master: a mix se equilibra sozinha.",
     "en": "One instance per track and one on the master: the mix balances itself."
    },
-   "version": "0.1.11",
-   "date": "2026-12-31",
+   "version": "0.1.12",
+   "date": "2027-01-01",
    "size": "20 MB",
    "notes": [
     {
@@ -276,7 +276,7 @@
      "en": "Fixes and improvements"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-AutoMix-0.1.11/NWD-AutoMix-0.1.11-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-AutoMix-0.1.12/NWD-AutoMix-0.1.12-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-AutoMix-0.1.1/NWD-AutoMix-0.1.1-mac.zip",
    "image": "automix",
    "comingSoon": false
@@ -1490,16 +1490,16 @@
     "pt": "Mede e explica o que um plugin faz: frequência, fase, harmônicos, dinâmica e latência, com comparação entre plugins.",
     "en": "Measures and explains what a plugin does: frequency, phase, harmonics, dynamics and latency, with plugin comparison."
    },
-   "version": "0.1.0",
-   "date": "2026-12-19",
-   "size": "85 MB",
+   "version": "0.1.12",
+   "date": "2027-01-01",
+   "size": "70 MB",
    "notes": [
     {
-     "pt": "Primeira versao",
-     "en": "First version"
+     "pt": "Correcoes e melhorias",
+     "en": "Fixes and improvements"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/Raio-X-0.1.0/Raio-X-0.1.0-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/Raio-X-0.1.12/Raio-X-0.1.12-win.zip",
    "mac": "",
    "image": "raiox",
    "comingSoon": false,
@@ -2985,8 +2985,8 @@
     "pt": "Equalizador transistorizado de 5 bandas, com mais punch, bandas dinâmicas, analisador e drive.",
     "en": "5-band transistor equalizer with more punch, dynamic bands, analyzer and drive."
    },
-   "version": "0.1.9",
-   "date": "2026-12-31",
+   "version": "0.1.12",
+   "date": "2027-01-01",
    "size": "8 MB",
    "notes": [
     {
@@ -2994,7 +2994,7 @@
      "en": "Fixes and improvements"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ3-Transistor-0.1.9/NEQ3-Transistor-0.1.9-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ3-Transistor-0.1.12/NEQ3-Transistor-0.1.12-win.zip",
    "mac": "",
    "image": "neq3",
    "comingSoon": false
@@ -3010,8 +3010,8 @@
     "pt": "Equalizador com a cor de fita: 5 bandas, bandas dinâmicas, analisador e drive de fita.",
     "en": "Equalizer with tape colour: 5 bands, dynamic bands, analyzer and tape drive."
    },
-   "version": "0.1.9",
-   "date": "2026-12-31",
+   "version": "0.1.12",
+   "date": "2027-01-01",
    "size": "8 MB",
    "notes": [
     {
@@ -3019,7 +3019,7 @@
      "en": "Fixes and improvements"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ-Tape-0.1.9/NEQ-Tape-0.1.9-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NEQ-Tape-0.1.12/NEQ-Tape-0.1.12-win.zip",
    "mac": "",
    "image": "neqtape",
    "comingSoon": false
@@ -3035,8 +3035,8 @@
     "pt": "Compressor para grupos e barramentos, com chave Stereo/Mono.",
     "en": "Compressor for groups and buses, with a Stereo/Mono switch."
    },
-   "version": "0.1.10",
-   "date": "2026-12-31",
+   "version": "0.1.12",
+   "date": "2027-01-01",
    "size": "7 MB",
    "notes": [
     {
@@ -3044,7 +3044,7 @@
      "en": "Fixes and improvements"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Group-Comp-0.1.10/NWD-Group-Comp-0.1.10-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Group-Comp-0.1.12/NWD-Group-Comp-0.1.12-win.zip",
    "mac": "",
    "image": "groupcomp",
    "comingSoon": false
@@ -3118,8 +3118,8 @@
     "pt": "Edita a pista de voz sozinho: acerta o volume das palavras, tira as respirações e salva um WAV novo no mesmo formato e na mesma posição. Vem de brinde em qualquer bundle.",
     "en": "Edits a vocal track by itself: evens out the words, removes the breaths and saves a new WAV in the same format and position. Free with any bundle."
    },
-   "version": "0.1.10",
-   "date": "2026-12-31",
+   "version": "0.1.12",
+   "date": "2027-01-01",
    "size": "4 MB",
    "notes": [
     {
@@ -3127,7 +3127,7 @@
      "en": "Fixes and improvements"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Track-Edit-0.1.10/NWD-Track-Edit-0.1.10-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Track-Edit-0.1.12/NWD-Track-Edit-0.1.12-win.zip",
    "mac": "",
    "image": "trackedit",
    "comingSoon": false,
