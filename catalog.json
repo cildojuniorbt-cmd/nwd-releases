@@ -3060,8 +3060,8 @@
     "pt": "O caráter de 19 microfones em 6 famílias, com padrão polar, proximidade, corpo, ar e saturação.",
     "en": "The character of 19 microphones in 6 families, with polar pattern, proximity, body, air and saturation."
    },
-   "version": "0.1.10",
-   "date": "2026-12-31",
+   "version": "0.1.13",
+   "date": "2027-01-01",
    "size": "19 MB",
    "notes": [
     {
@@ -3069,7 +3069,7 @@
      "en": "Fixes and improvements"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Mic-DNA-0.1.10/NWD-Mic-DNA-0.1.10-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Mic-DNA-0.1.13/NWD-Mic-DNA-0.1.13-win.zip",
    "mac": "",
    "image": "micdna",
    "comingSoon": false
