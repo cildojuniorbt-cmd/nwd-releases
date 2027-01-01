@@ -3118,7 +3118,7 @@
     "pt": "Edita a pista de voz sozinho: acerta o volume das palavras, tira as respirações e salva um WAV novo no mesmo formato e na mesma posição. Vem de brinde em qualquer bundle.",
     "en": "Edits a vocal track by itself: evens out the words, removes the breaths and saves a new WAV in the same format and position. Free with any bundle."
    },
-   "version": "0.1.16",
+   "version": "0.1.17",
    "date": "2027-01-01",
    "size": "4 MB",
    "notes": [
@@ -3127,7 +3127,7 @@
      "en": "Fixes and improvements"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Track-Edit-0.1.16/NWD-Track-Edit-0.1.16-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Track-Edit-0.1.17/NWD-Track-Edit-0.1.17-win.zip",
    "mac": "",
    "image": "trackedit",
    "comingSoon": false,
