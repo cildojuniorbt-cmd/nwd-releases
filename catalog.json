@@ -17,7 +17,7 @@
     "pt": "Reverb com oito tipos: sala, hall, plate, chamber, mola, shimmer, vintage e gated.",
     "en": "Reverb with eight types: room, hall, plate, chamber, spring, shimmer, vintage and gated."
    },
-   "version": "0.1.15",
+   "version": "0.1.16",
    "date": "2027-01-01",
    "size": "9 MB",
    "notes": [
@@ -26,7 +26,7 @@
      "en": "Fixes and improvements"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Verb-0.1.15/NWD-Verb-0.1.15-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Verb-0.1.16/NWD-Verb-0.1.16-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Verb-0.1.1/NWD-Verb-0.1.1-mac.zip",
    "image": "nverb",
    "comingSoon": false
@@ -42,7 +42,7 @@
     "pt": "Delay híbrido: digital, fita, analógico, lo-fi, reverso, multi-cabeças, ambiente, shimmer e filtro.",
     "en": "Hybrid delay: digital, tape, analog, lo-fi, reverse, multi-head, ambient, shimmer and filter."
    },
-   "version": "0.1.15",
+   "version": "0.1.16",
    "date": "2027-01-01",
    "size": "8 MB",
    "notes": [
@@ -51,7 +51,7 @@
      "en": "Fixes and improvements"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Delay-0.1.15/NWD-Delay-0.1.15-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Delay-0.1.16/NWD-Delay-0.1.16-win.zip",
    "mac": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Delay-0.1.1/NWD-Delay-0.1.1-mac.zip",
    "image": "ndelay",
    "comingSoon": false
@@ -3060,7 +3060,7 @@
     "pt": "O caráter de 19 microfones em 6 famílias, com padrão polar, proximidade, corpo, ar e saturação.",
     "en": "The character of 19 microphones in 6 families, with polar pattern, proximity, body, air and saturation."
    },
-   "version": "0.1.15",
+   "version": "0.1.16",
    "date": "2027-01-01",
    "size": "19 MB",
    "notes": [
@@ -3069,7 +3069,7 @@
      "en": "Fixes and improvements"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Mic-DNA-0.1.15/NWD-Mic-DNA-0.1.15-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Mic-DNA-0.1.16/NWD-Mic-DNA-0.1.16-win.zip",
    "mac": "",
    "image": "micdna",
    "comingSoon": false
@@ -3118,7 +3118,7 @@
     "pt": "Edita a pista de voz sozinho: acerta o volume das palavras, tira as respirações e salva um WAV novo no mesmo formato e na mesma posição. Vem de brinde em qualquer bundle.",
     "en": "Edits a vocal track by itself: evens out the words, removes the breaths and saves a new WAV in the same format and position. Free with any bundle."
    },
-   "version": "0.1.15",
+   "version": "0.1.16",
    "date": "2027-01-01",
    "size": "4 MB",
    "notes": [
@@ -3127,7 +3127,7 @@
      "en": "Fixes and improvements"
     }
    ],
-   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Track-Edit-0.1.15/NWD-Track-Edit-0.1.15-win.zip",
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Track-Edit-0.1.16/NWD-Track-Edit-0.1.16-win.zip",
    "mac": "",
    "image": "trackedit",
    "comingSoon": false,
