@@ -3135,6 +3135,31 @@
    "gift": true,
    "type": "app",
    "area": "audio"
+  },
+  {
+   "id": "NWD Limit",
+   "category": "Classic",
+   "kind": {
+    "pt": "Limitador",
+    "en": "Limiter"
+   },
+   "description": {
+    "pt": "Limitador de master e de grupo: Threshold, Ceiling, True Peak, três modos e ligação Stereo, Dual Mono ou Mid/Side.",
+    "en": "Mastering and bus limiter: Threshold, Ceiling, True Peak, three modes and Stereo, Dual Mono or Mid/Side link."
+   },
+   "version": "0.1.23",
+   "date": "2027-01-02",
+   "size": "7 MB",
+   "notes": [
+    {
+     "pt": "Correcoes e melhorias",
+     "en": "Fixes and improvements"
+    }
+   ],
+   "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Limit-0.1.23/NWD-Limit-0.1.23-win.zip",
+   "mac": "",
+   "image": "nlimit",
+   "comingSoon": false
   }
  ],
  "bundles": [
@@ -3172,6 +3197,7 @@
     "NWD ChronoBus",
     "NWD Group Comp",
     "NWD Mic DNA",
+    "NWD Limit",
     "NWD Channel",
     "NWD X-Strip",
     "NWD MasterPro",
@@ -3259,8 +3285,8 @@
  ],
  "news": [],
  "center": {
-  "version": "0.1.18",
-  "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Center-0.1.18/NWD-Center-Setup-0.1.18.exe",
+  "version": "0.1.23",
+  "win": "https://github.com/cildojuniorbt-cmd/nwd-releases/releases/download/NWD-Center-0.1.23/NWD-Center-Setup-0.1.23.exe",
   "mac": "",
   "notes": [
    {
